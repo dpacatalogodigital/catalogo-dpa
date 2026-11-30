@@ -4417,10 +4417,51 @@
       "descripcion": "El ícono del muscle car americano en su máxima expresión.\nEste Mustang 5.0 GT 2019 combina potencia, tecnología y diseño.\n°Motor y prestaciones:\nV8 5.0L Coyote de 466 CV y 569 Nm\nTracción trasera\nAceleración de 0 a 100 km/h en solo 4,3 segundos\n°Diseño y exterior:\nColor rojo intenso\nLlantas de aleación de 19”\nEscape doble con válvula activa y apertura libre automática\nFaros full LED y capot ventilado\n°Interior y confort:\nTapizados en cuero\nButacas deportivas eléctricas y calefaccionadas\nSistema multimedia SYNC 3 con pantalla táctil de 8”\nAudio premium Bang & Olufsen\nClimatizador bi-zona y encendido sin llave\n°Seguridad y tecnología:\nModos de conducción: Normal, Sport+, Track, Drag y Snow/Wet\nFrenos Brembo de alto rendimiento\nControl de tracción y estabilidad\nCámara de retroceso y sensores\n°Estado general:\nMantenido con dedicación\nSonido, presencia y carácter inconfundibles",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/1216d60b-c328-4402-9d65-8e7525547587.jpg"
+    },
+    {
+      "id": 118,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/65e15eaa-5c06-487c-8b22-f84596a9c64a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/96310afb-f2c4-4f31-888e-825388a50161.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/55eaac7c-5c4b-412a-b44d-8e6d8367b557.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ef202109-9031-4441-8c1b-9f7a13ac31fc.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/43c6822b-9c6c-4563-9754-9a9e4847ff43.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/6fe8bdfb-13b1-462a-bf6d-72aafa50062d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/99348715-08f3-428e-a756-2fb2567a18b6.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/4c5ec72e-d4bd-4b82-84c6-0987e56394c8.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f9c2ef8e-da44-4827-a1e0-9089cd7efe2f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1f601dae-1d9c-4dbf-a6ed-5a6ba469ce22.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0c61d19b-6bc6-4682-bbdf-92f22ae7be53.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e35e310c-0b6a-4078-acb5-00c474fda63a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5db7e430-165c-4b03-b071-e7e248c0c784.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/24b96094-06b3-41b9-b133-f9ca457e2900.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0f095fec-2c0b-491a-9420-cc73ca87517d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/708e3e54-c3ec-43f8-a378-f90bb1406518.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5952ca2a-8433-46d6-a977-f13ed01a1ea5.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5ed73fd1-488d-412a-b4e3-97120e617fff.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0058cb6f-30b9-4156-a0ff-c0ff0dfb5c48.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-11-30T20:21:09.255Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-11-30T20:21:09.255Z",
+      "marca": "FORD",
+      "modelo": "Mustang GT 5.0 V8",
+      "tipo": "Coupé",
+      "anio": 2022,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "AT10 - 2022",
+      "precio": "",
+      "descripcion": "- Motor 5.0 V8 Coyote, naftero y de aspiración natural\n- Caja automática de 10 velocidades\n- Levas de cambio al volante\n- Diferencial autoblocante\n- Dirección asistida eléctrica\n- 466 CV de potencia y 569 Nm de torque\n- Inyección de combustible directa e indirecta\n- Suspensión adaptativa MagneRide\n- Frenos delanteros Brembo de 6 pistones\n- Discos de freno ventilados en las cuatro ruedas\n- Modos de conducción seleccionables\n- Sistema Track Apps de medición de prestaciones\n- Sistema Line Lock\n- Escape activo con válvulas y sonido configurable: Silencioso, Normal, Sport y Pista\n- Cuádruple salida de escape\n- Tablero de instrumentos digital configurable de 12”\n- Climatizador automático bizona\n- Tapizado en cuero\n- Butacas delanteras calefaccionadas y refrigeradas\n- Volante deportivo multifunción revestido en cuero\n- Sistema multimedia SYNC 3 con pantalla táctil de 8”\n- Apple CarPlay y Android Auto\n- Sistema de sonido premium Bang & Olufsen de 12 parlantes\n- Acceso sin llave y arranque por botón\n- Control de velocidad crucero adaptativo\n- Cámara de retroceso y sensores traseros\n- Asistente de mantenimiento de carril\n- Sistema de precolisión con frenado autónomo\n- Control de estabilidad y tracción\n- 8 airbags\n- Faros delanteros y traseros Full LED\n- Llantas de aleación de 19”\n- Tan solo 20.000 km\n- PROTECCION FULL PPF (EN TODA LA CARROCERIA)\n\nUn auténtico Muscle Car americano. 466 CV, el inconfundible sonido de su V8 aspirado y toda la esencia Mustang",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/65e15eaa-5c06-487c-8b22-f84596a9c64a.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 118,
+  "nextId": 119,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -7483,6 +7524,31 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "071f7aa1-50d5-451a-8f06-bc3933d40f4b",
+      "vehiculoId": 118,
+      "tipo": "alta",
+      "fecha": "2026-11-30T20:21:09.255Z",
+      "mes": "2026-11",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
