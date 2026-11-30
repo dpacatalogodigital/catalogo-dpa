@@ -1463,11 +1463,11 @@
       "datos": "Nafta - MT5",
       "marca": "RENAULT",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-07-20-at-10.13.49-am.jpeg-1789069361014-0",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "fechaAlta": null,
-      "fechaBaja": null,
+      "fechaBaja": "2026-11-30T14:37:55.211Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": null
+      "fechaUltimaModificacion": "2026-11-30T14:37:55.211Z"
     },
     {
       "imagenes": [
@@ -7367,6 +7367,18 @@
       "fecha": "2026-11-30T14:34:07.306Z",
       "mes": "2026-11",
       "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "b383d000-aa83-46b9-a553-937292838c73",
+      "vehiculoId": 41,
+      "tipo": "baja",
+      "fecha": "2026-11-30T14:37:55.211Z",
+      "mes": "2026-11",
+      "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
