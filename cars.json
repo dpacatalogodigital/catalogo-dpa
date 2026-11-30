@@ -334,11 +334,11 @@
       "datos": "Nafta - AT",
       "marca": "DODGE-RAM",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-05-12-at-1.26.17-pm.jpeg-1788978819896-0",
-      "estadoInventario": "activo",
+      "estadoInventario": "reservado",
       "fechaAlta": null,
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": null
+      "fechaUltimaModificacion": "2026-11-30T15:13:38.862Z"
     },
     {
       "imagenes": [
@@ -7392,6 +7392,18 @@
       "mes": "2026-11",
       "estadoAnterior": "reservado",
       "estadoPosterior": "activo",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "02735749-08e5-4b1a-971b-a19db6e2784f",
+      "vehiculoId": 14,
+      "tipo": "modificacion",
+      "fecha": "2026-11-30T15:13:38.862Z",
+      "mes": "2026-11",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "reservado",
       "campos": [
         "estadoInventario"
       ]
