@@ -4127,12 +4127,12 @@
         "/catalogo-dpa/imagenes/vehiculos/4525e176-7de2-4d0f-9f6c-3dde255e059c.jpg",
         "/catalogo-dpa/imagenes/vehiculos/2869e37c-be67-4fb2-90c7-c9381895d9f9.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-19T21:35:33.188Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-24T17:47:11.526Z",
+      "fechaUltimaModificacion": "2026-12-02T13:00:11.083Z",
       "marca": "VOLKSWAGEN",
       "modelo": "UP! 1.0 TSI PEPPER",
       "tipo": "Hatch",
@@ -7829,6 +7829,18 @@
       "campos": [
         "recienLlegado",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "77ab6873-be54-4327-8cbb-07d7119388d0",
+      "vehiculoId": 110,
+      "tipo": "modificacion",
+      "fecha": "2026-12-02T13:00:11.083Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
       ]
     }
   ],
