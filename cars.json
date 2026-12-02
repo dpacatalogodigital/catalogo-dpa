@@ -4282,12 +4282,12 @@
         "/catalogo-dpa/imagenes/vehiculos/4f1c4d53-f8ec-44af-95be-7dd7bbcff2b3.jpg",
         "/catalogo-dpa/imagenes/vehiculos/46f811ee-072f-46bd-9fc1-07ebd2fb7fd8.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-24T17:37:15.530Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-02T12:59:24.681Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-24T17:37:15.530Z",
+      "fechaUltimaModificacion": "2026-12-02T12:59:24.681Z",
       "marca": "VOLKSWAGEN",
       "modelo": "CrossFox 1.6 Highline",
       "tipo": "SUV",
@@ -4297,7 +4297,7 @@
       "datos": "MT5 - Nafta",
       "precio": "",
       "descripcion": "- Motor 1.6 naftero de 101 CV\n- Dirección asistida hidráulica\n- Aire acondicionado\n- Levantavidrios eléctricos\n- Espejos exteriores con regulación eléctrica\n- Cierre centralizado con comando a distancia\n- Alarma antirrobo\n- Volante regulable en altura y profundidad\n- Computadora de a bordo\n- Equipo de audio con CD y MP3\n- Frenos ABS\n- Doble airbag frontal\n- Inmovilizador electrónico de motor\n- Faros antiniebla delanteros y trasero\n- Llantas de aleación de 15”\n- Neumáticos de perfil mixto 205/60 R15\n- Barras longitudinales de techo\n- Estribos laterales\n- Molduras protectoras de carrocería\n- Rueda de auxilio exterior sobre el portón trasero\n- Mayor despeje del suelo y estética aventurera",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/a96b0f3b-12ed-4069-aa04-b8cf7b75a385.jpg"
     },
     {
@@ -7815,6 +7815,19 @@
       "estadoAnterior": "activo",
       "estadoPosterior": "reservado",
       "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "ad77e121-7e47-45d1-8cd3-9296856fad41",
+      "vehiculoId": 114,
+      "tipo": "baja",
+      "fecha": "2026-12-02T12:59:24.681Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "recienLlegado",
         "estadoInventario"
       ]
     }
