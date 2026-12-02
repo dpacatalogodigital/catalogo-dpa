@@ -4205,12 +4205,12 @@
         "/catalogo-dpa/imagenes/vehiculos/a9268b49-60bc-44ce-844b-64620e2f6967.jpg",
         "/catalogo-dpa/imagenes/vehiculos/6af6ac2b-0c1f-48b2-a66b-a4448fc3792f.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-19T21:41:01.561Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-19T21:41:01.561Z",
+      "fechaUltimaModificacion": "2026-12-02T13:00:37.281Z",
       "marca": "FIAT",
       "modelo": "Cronos Drive 1.3",
       "tipo": "Sedán",
@@ -7836,6 +7836,18 @@
       "vehiculoId": 110,
       "tipo": "modificacion",
       "fecha": "2026-12-02T13:00:11.083Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "1ffc9d98-62d1-488b-9b44-811248c7680e",
+      "vehiculoId": 112,
+      "tipo": "modificacion",
+      "fecha": "2026-12-02T13:00:37.281Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
