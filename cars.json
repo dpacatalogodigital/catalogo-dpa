@@ -4613,10 +4613,49 @@
       "descripcion": "- Tecnología y diseño francés que se sienten desde el primer kilómetro 🇫🇷⚡\n- Pantalla multimedia táctil con Android Auto y Apple CarPlay\n- i-Cockpit digital 3D\n- Volante multifunción compacto\n-  Sensores de estacionamiento y cámara de retroceso.\n- Encendido sin llave\n- Control de velocidad crucero\n- Climatizador automático bi-zona\n- Techo solar skyview\n- Tapizados de cuero\n- Cargador inalámbrico de dispositivos\n- Service de los 60.000 recién realizado\n\nUn hatch que combina estilo, tecnología y una experiencia de manejo única.",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/75638f5e-4f58-4170-84a8-d38f8574a8f9.jpg"
+    },
+    {
+      "id": 123,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/c205604e-82de-4887-9c4e-1ef5226643f3.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/546fac51-f1ed-45ca-8408-6b55f37bf30e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f13a706f-8767-46bd-972a-a57c06aadeac.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b36e9dbe-0815-442b-946f-a4ce94b2e6f1.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f179164a-7698-491f-b5ee-e76c8181072d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/60032f0c-f2ae-4eab-833a-f74304f1634e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e5418499-5f73-4655-8386-9548cd44f3b6.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c02d81cd-9bed-41db-90fa-6e60243115ca.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2f5e0d1e-3461-4f65-9bb2-5e89aed189f2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2c30b84c-2ee2-453d-8d79-8d766d5717a5.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/31ed7a3c-f3db-493e-a357-2e9cfa11a696.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/8a7942d8-7f1e-44dd-8136-49f252c7a296.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/4f634053-0d84-4545-bd6a-99b2c1229649.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/35290abc-671a-44c5-b09a-e00273a8ea29.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/01376109-185b-4292-a578-b2a57de52c3f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/eaf31721-dad3-4cc2-ae0c-58a3f2dabf9f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c8b97bea-eb1b-4ebb-9d8c-9398da2e9321.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-03T18:52:13.800Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-03T18:52:13.800Z",
+      "marca": "CITROËN",
+      "modelo": "C3 1.6 VTi Feel",
+      "tipo": "Hatch",
+      "anio": 2019,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "AT6 - Nafta",
+      "precio": "",
+      "descripcion": "- Motor 1.6 VTi de 115 CV.\n- Dirección asistida eléctricamente.\n- Aire acondicionado.\n- Pantalla multimedia táctil de 7”.\n- Conectividad Bluetooth y USB.\n- Volante multifunción.\n- Control y limitador de velocidad crucero.\n- Levantavidrios eléctricos delanteros y traseros.\n- Cierre centralizado con comando a distancia.\n- Espejos exteriores con regulación eléctrica.\n- Doble airbag frontal.\n- Frenos ABS con distribución electrónica de frenado.\n- Faros antiniebla delanteros.\n- Llantas de aleación.\n- Anclajes ISOFIX.\nUna excelente combinación de confort, diseño y practicidad, ideal para el uso diari",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/c205604e-82de-4887-9c4e-1ef5226643f3.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 123,
+  "nextId": 124,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -7853,6 +7892,31 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "8ed2051b-2c05-4d10-aea7-2927248afe8f",
+      "vehiculoId": 123,
+      "tipo": "alta",
+      "fecha": "2026-12-03T18:52:13.800Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
