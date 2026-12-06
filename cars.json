@@ -253,11 +253,11 @@
       "datos": "7AS - Nafta - AT",
       "marca": "CHEVROLET",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-08-21-at-7.11.17-pm.jpeg-1788976153421-0",
-      "estadoInventario": "reservado",
+      "estadoInventario": "vendido",
       "fechaAlta": null,
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-06T16:55:12.263Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-01T13:32:46.207Z"
+      "fechaUltimaModificacion": "2026-12-06T16:55:12.263Z"
     },
     {
       "imagenes": [
@@ -8174,6 +8174,18 @@
         "descripcion",
         "imagenes",
         "portada",
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "27848d89-f48a-48d4-ba1a-d7407f268f9f",
+      "vehiculoId": 11,
+      "tipo": "baja",
+      "fecha": "2026-12-06T16:55:12.263Z",
+      "mes": "2026-12",
+      "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
         "estadoInventario"
       ]
     }
