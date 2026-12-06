@@ -3743,9 +3743,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-12T15:08:11.142Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-06T16:59:48.090Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-19T21:47:17.343Z",
+      "fechaUltimaModificacion": "2026-12-06T16:59:48.090Z",
       "marca": "PEUGEOT",
       "modelo": "408 1.6 HDi Feline",
       "tipo": "Sedán",
@@ -3755,7 +3755,7 @@
       "datos": "L/15 - MT6 - Diesel",
       "precio": "",
       "descripcion": "- Motor 1.6 HDi turbodiésel de 115 CV\n- Excelente rendimiento de combustible y autonomía\n- Rediseño exterior e interior de la línea 2015\n- Dirección asistida hidráulica\n- Climatizador automático bizona\n- Techo solar eléctrico \n- Tapizado en cuero\n- Volante multifunción revestido en cuero\n- Control de velocidad crucero y limitador\n- Computadora de a bordo\n- Pantalla multimedia táctil con navegador GPS\n- Conectividad Bluetooth y USB\n- Sensores de estacionamiento traseros\n- Sensor de lluvia y encendido automático de luces\n- Levantavidrios eléctricos en las cuatro puertas\n- Espejos exteriores con regulación eléctrica\n- Frenos ABS con distribución electrónica de frenado",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/df165663-47e2-4660-9337-da86b851bdf2.jpg"
     },
     {
@@ -8209,6 +8209,18 @@
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "reservado",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "f8da1e1e-2666-4dc1-933e-50c90b0f8d91",
+      "vehiculoId": 100,
+      "tipo": "baja",
+      "fecha": "2026-12-06T16:59:48.090Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
       ]
