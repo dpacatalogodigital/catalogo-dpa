@@ -4810,10 +4810,50 @@
       "descripcion": "- Motor 1.6 HDi turbodiésel de 115 CV\n- Torque máximo de 270 Nm\n- Excelente consumo de combustible y autonomía\n- 100.000 km\n- Dirección asistida hidráulica variable\n- Climatizador automático bizona\n- Techo panorámico de vidrio con cortina eléctrica\n- Control de velocidad crucero y limitador\n- Volante regulable en altura y profundidad\n- Computadora de a bordo multifunción\n- Levantavidrios eléctricos secuenciales en las cuatro puertas\n- Espejos exteriores con regulación eléctrica\n- Guantera refrigerada\n- Llantas de aleación de 16”\n- Faros antiniebla delanteros\n- Control de estabilidad ESP\n- Asistente de arranque en pendiente (Hill Assist)\n- Frenos a disco en las cuatro ruedas\n- ABS con distribución electrónica de frenado y asistencia de emergencia\n- Doble airbag frontal\n- Anclajes ISOFIX\n- \nExcelente combinación de confort, prestaciones y economía de combustible, con el reconocido motor HDi de Peugeot",
       "estadoInventario": "proximo_ingreso",
       "portada": "/catalogo-dpa/imagenes/vehiculos/0bfab935-8fa1-4771-b912-6ff960756c5f.jpg"
+    },
+    {
+      "id": 128,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/592b7e52-2503-4030-ad6d-d62445d11160.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1e19119f-6206-4d57-b4eb-2ef04c10a84d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/948e9c7c-4ade-4d00-a6ad-438b833dff5a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/db9cdc8a-da13-4b4c-b00d-17488de876cc.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/7d070064-c469-4b45-a5dd-60541532c054.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5e34c73e-464d-4307-a3bd-b3c9f0ae5402.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/17880d40-d45e-4392-9440-7a97ef8769b5.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f1ee5adf-04d2-4cdc-855c-37094e149b7d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1b442635-4480-49b2-983a-5a937673193a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1a09f70c-9cc3-45cb-90de-ad00a36cff51.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ece75fad-a8c2-41be-9a9d-da2323107d39.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/a7608d6a-5fff-4096-9a57-07c3a71bd536.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/906c9c3a-c99b-4078-b3cc-d5e3bf91ac16.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/028e8ac7-a3a5-4e67-a932-0252ed77d2ea.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b798975f-33ec-4b0e-8d0f-f6d2b80f1f93.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/3e97dd0f-315d-434a-aeff-207438773840.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/bceda03a-cc16-4625-872a-af9a58056492.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2a220a8a-1351-4607-9ff2-fc2d16138f0c.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-06T17:14:09.316Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-06T17:14:09.316Z",
+      "marca": "FORD",
+      "modelo": "Ranger 2.0 Bi-Turbo Limited 4x4",
+      "tipo": "Pick-Up",
+      "anio": 2023,
+      "kilometros": 70000,
+      "condicion": "usado",
+      "datos": "AT10 - Diesel",
+      "precio": "",
+      "descripcion": "- Motor 2.0 Bi-Turbo diésel de 210 CV y 500 Nm de torque.\n- Tracción 4x4 con reductora.\n- Bloqueo de diferencial trasero.\n- Sistema de gestión de terreno con 6 modos de conducción.\n- Llantas de aleación de 18”.\n- Ópticas delanteras y traseras Full LED.\n- Tapizados de cuero.\n- Climatizador automático bizona.\n- Tablero de instrumentos digital de 8”.\n- Pantalla multimedia vertical de 12” con sistema SYNC 4.\n- Android Auto y Apple CarPlay inalámbricos\n- Cargador inalámbrico de celular.\n- Acceso sin llave y arranque por botón.\n- Encendido remoto.\n- Freno de estacionamiento eléctrico.\n- Control de velocidad crucero.\n- Cámara de retroceso y sensores de estacionamiento delanteros y traseros.\n- 7 airbags.\n- Asistente de precolisión con frenado autónomo de emergencia.\n- Asistente de  mantenimiento de carril.\n- Control automático de luces altas.\n- Monitoreo de presión de neumáticos.\n- Control de estabilidad, tracción y descenso.\n- Barra San Antonio, estribos laterales y barras de techo.\n- Cobertor e iluminación de caja de carga.",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/592b7e52-2503-4030-ad6d-d62445d11160.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 128,
+  "nextId": 129,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -8234,6 +8274,31 @@
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "54e95b8c-8375-4755-b622-c4a3e34af9fd",
+      "vehiculoId": 128,
+      "tipo": "alta",
+      "fecha": "2026-12-06T17:14:09.316Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
         "estadoInventario"
       ]
     }
