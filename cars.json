@@ -4093,7 +4093,7 @@
       "fechaAlta": "2026-11-19T21:30:49.193Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-19T21:30:49.193Z",
+      "fechaUltimaModificacion": "2026-12-10T13:14:37.809Z",
       "marca": "TOYOTA",
       "modelo": " Hilux 2.4 DX Doble Cabina 4x2",
       "tipo": "Pick-Up",
@@ -4103,7 +4103,7 @@
       "datos": "MT6 - Diesel",
       "precio": "",
       "descripcion": "- Motor 2.4 turbodiésel de 150 CV y 400 Nm de torque\n- Distribución por cadena\n- Turbocompresor de geometría variable e intercooler\n- Dirección asistida hidráulica\n- Aire acondicionado\n- Pantalla multimedia táctil de 8”\n- Conectividad Bluetooth y USB\n- Volante multifunción regulable en altura y profundidad\n- Control de velocidad crucero\n- Computadora de a bordo\n- Levantavidrios eléctricos delanteros\n- Espejos exteriores eléctricos con luz de giro\n- Cierre centralizado con comando a distancia",
-      "estadoInventario": "activo",
+      "estadoInventario": "reservado",
       "portada": "/catalogo-dpa/imagenes/vehiculos/3641fe26-1d5e-4bbc-8812-a3396afdddef.jpg"
     },
     {
@@ -8491,6 +8491,18 @@
         "descripcion",
         "imagenes",
         "portada",
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "cd87fc9a-e9b9-4c16-b55e-a4ce9a93b584",
+      "vehiculoId": 109,
+      "tipo": "modificacion",
+      "fecha": "2026-12-10T13:14:37.809Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "reservado",
+      "campos": [
         "estadoInventario"
       ]
     }
