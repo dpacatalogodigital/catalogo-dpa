@@ -3199,9 +3199,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-10-14T17:47:00.255Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-14T15:27:49.958Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-10-14T17:48:09.296Z",
+      "fechaUltimaModificacion": "2026-12-14T15:27:49.958Z",
       "marca": "FORD",
       "modelo": "Ranger 2.0 XLT 4x2 ",
       "tipo": "Pick-Up",
@@ -3211,7 +3211,7 @@
       "datos": "AT10",
       "precio": "",
       "descripcion": "",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/861f3b66-a5e0-4329-b5b4-65ab8a0a2641.jpg"
     },
     {
@@ -8538,6 +8538,18 @@
       "fecha": "2026-12-14T15:25:36.048Z",
       "mes": "2026-12",
       "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "6a9b9c24-cac7-4618-b941-34c7211b7634",
+      "vehiculoId": 86,
+      "tipo": "baja",
+      "fecha": "2026-12-14T15:27:49.958Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
