@@ -4875,9 +4875,9 @@
       "recienLlegado": true,
       "sale": false,
       "fechaAlta": "2026-12-06T17:19:42.384Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-14T15:29:32.889Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-06T17:19:42.384Z",
+      "fechaUltimaModificacion": "2026-12-14T15:29:32.889Z",
       "marca": "FORD",
       "modelo": "Ranger 2.2 XLT 4x2",
       "tipo": "Pick-Up",
@@ -4887,7 +4887,7 @@
       "datos": "AT6 - Diesel",
       "precio": "",
       "descripcion": "- Motor 2.2 Duratorq TDCi turbodiésel de 160 CV\n- Torque máximo de 385 Nm\n- Tracción trasera 4x2\n- Dirección asistida eléctrica\n- 96.000 km y estado impecable\n- Climatizador automático digital bizona\n- Tapizado en tela\n- Volante multifunción revestido en cuero\n- Control de velocidad crucero\n- Sistema multimedia SYNC 3 con pantalla táctil de 8”\n- Apple CarPlay y Android Auto\n- Conectividad Bluetooth y USB\n- Cámara de retroceso\n- Sensores de estacionamiento traseros\n- Computadora de a bordo con pantalla color de 4,2”\n- Levantavidrios eléctricos\n- Espejos exteriores eléctricos\n- Control de estabilidad, tracción y antivuelco\n- Asistente de arranque en pendiente\n- Control de balanceo de tráiler\n- Frenos ABS con distribución electrónica de frenado\n- 7 airbags\n- Anclajes ISOFIX\n- Llantas de aleación de 17”\n- Faros antiniebla delanteros\n- Parrilla cromada\n- Estribos laterales",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/feec7044-b2b5-4b66-8c53-42944fd04367.jpg"
     },
     {
@@ -8548,6 +8548,18 @@
       "vehiculoId": 86,
       "tipo": "baja",
       "fecha": "2026-12-14T15:27:49.958Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "15bc5cc6-c759-4d2c-96ba-2922fedbb2a3",
+      "vehiculoId": 129,
+      "tipo": "baja",
+      "fecha": "2026-12-14T15:29:32.889Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
