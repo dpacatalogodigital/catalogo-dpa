@@ -4319,12 +4319,12 @@
         "/catalogo-dpa/imagenes/vehiculos/58c84a6e-94a4-4c10-8fa8-f379dbd58259.jpg",
         "/catalogo-dpa/imagenes/vehiculos/8f3072e1-259e-4ab2-b2ae-e8b6166dcf78.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-24T17:40:59.329Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-14T15:23:41.370Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-24T17:59:39.378Z",
+      "fechaUltimaModificacion": "2026-12-14T15:23:41.370Z",
       "marca": "CHEVROLET",
       "modelo": " S10 2.8 High Country 4x4",
       "tipo": "Pick-Up",
@@ -4334,7 +4334,7 @@
       "datos": "AT6Secuencial - Diesel",
       "precio": "",
       "descripcion": "- Motor 2.8 Duramax turbodiésel de 200 CV y 500 Nm de torque\n- Tracción 4x4 con reductora y selector electrónico\n- Dirección asistida eléctrica\n- Climatizador automático\n- Tapizado en cuero exclusivo Brownstone\n- Butaca del conductor con regulación eléctrica de 6 posiciones\n- Volante multifunción revestido en cuero\n- Control de velocidad crucero\n- Encendido remoto del motor\n- Pantalla multimedia Chevrolet MyLink de 8”\n- Navegador GPS integrado\n- Apple CarPlay y Android Auto\n- Bluetooth, USB y comandos de voz\n- Sistema de asistencia OnStar\n- Cámara de retroceso\n- Sensores de estacionamiento traseros\n- Sensor de lluvia y encendido automático de luces\n- Espejo retrovisor interior fotocromático\n- Levantavidrios eléctricos en las cuatro puertas\n- Llantas de aleación de 18”\n- Faros antiniebla delanteros\n- Control de estabilidad y tracción\n- Asistente de arranque en pendiente\n- Control de descenso\n- Frenos ABS con distribución electrónica de frenado\n- Airbags frontales\n- Anclajes ISOFIX\n- Estribos laterales\n- Barras de techo y barra deportiva exclusiva High Country\n- Protector de caja de carga",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/a785511f-681a-436d-854f-b8b5ac8d5a3b.jpg"
     },
     {
@@ -8503,6 +8503,19 @@
       "estadoAnterior": "activo",
       "estadoPosterior": "reservado",
       "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "5914d3a5-ae8c-48b6-b5d3-20adaa0754ec",
+      "vehiculoId": 115,
+      "tipo": "baja",
+      "fecha": "2026-12-14T15:23:41.370Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "recienLlegado",
         "estadoInventario"
       ]
     }
