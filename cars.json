@@ -1685,11 +1685,11 @@
       "datos": "Diesel - AT",
       "marca": "TOYOTA",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-07-14-at-11.43.22-am.jpeg-1789071149346-0",
-      "estadoInventario": "reservado",
+      "estadoInventario": "vendido",
       "fechaAlta": null,
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-14T15:39:29.653Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-26T13:30:53.668Z"
+      "fechaUltimaModificacion": "2026-12-14T15:39:29.653Z"
     },
     {
       "imagenes": [
@@ -8586,6 +8586,18 @@
       "fecha": "2026-12-14T15:38:38.738Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "81988484-8657-4ecd-8397-74f97149be31",
+      "vehiculoId": 46,
+      "tipo": "baja",
+      "fecha": "2026-12-14T15:39:29.653Z",
+      "mes": "2026-12",
+      "estadoAnterior": "reservado",
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
