@@ -3975,9 +3975,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-12T20:59:34.238Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-14T15:43:26.548Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-12T20:59:34.238Z",
+      "fechaUltimaModificacion": "2026-12-14T15:43:26.548Z",
       "marca": "VOLKSWAGEN",
       "modelo": "Gol Trend 1.6 ",
       "tipo": "Hatch",
@@ -3987,7 +3987,7 @@
       "datos": "5p - MT - Nafta",
       "precio": "",
       "descripcion": "",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/ed8e8b78-be78-45c3-8485-1add5afdff11.jpg"
     },
     {
@@ -8610,6 +8610,18 @@
       "fecha": "2026-12-14T15:41:47.874Z",
       "mes": "2026-12",
       "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "2d28f227-3a80-4b17-8e38-e9658795bb59",
+      "vehiculoId": 106,
+      "tipo": "baja",
+      "fecha": "2026-12-14T15:43:26.548Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
