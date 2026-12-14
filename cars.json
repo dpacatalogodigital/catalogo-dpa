@@ -3277,9 +3277,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-10-14T17:53:15.557Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-14T15:37:23.029Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-10-27T19:41:15.500Z",
+      "fechaUltimaModificacion": "2026-12-14T15:37:23.029Z",
       "marca": "RENAULT",
       "modelo": "Clio 2 1.2 Authentic Pack",
       "tipo": "Hatch",
@@ -3289,7 +3289,7 @@
       "datos": "MT - Nafta",
       "precio": "",
       "descripcion": "",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/d8e780f4-a43f-41cb-897a-5380a78520a3.jpg"
     },
     {
@@ -8560,6 +8560,18 @@
       "vehiculoId": 129,
       "tipo": "baja",
       "fecha": "2026-12-14T15:29:32.889Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "ff5aba6b-3e78-4952-bcd7-634668e38a9e",
+      "vehiculoId": 88,
+      "tipo": "baja",
+      "fecha": "2026-12-14T15:37:23.029Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
