@@ -4674,12 +4674,12 @@
         "/catalogo-dpa/imagenes/vehiculos/3d2efa95-52aa-436d-a340-24f037b8afee.jpg",
         "/catalogo-dpa/imagenes/vehiculos/7ef251d3-28c2-45bd-a7c0-0a582db9fa03.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-03T19:01:09.147Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-03T19:01:09.147Z",
+      "fechaUltimaModificacion": "2026-12-15T18:37:57.859Z",
       "marca": "VOLKSWAGEN",
       "modelo": "Amarok 3.0 V6 Extreme 4x4",
       "tipo": "Pick-Up",
@@ -4689,7 +4689,7 @@
       "datos": "AT - 2018",
       "precio": "",
       "descripcion": "- Alzacristales y espejos eléctricos\n- Tapizados de cuero\n- Butacas calefaccionadas y con regulacion electrica\n- Climatizador automático \n- Velocidad crucero\n- Pantalla multimedia con navegador y camara de retroceso \n- Sensores de estacionamiento delanteros y traseros \n- Faros auxiliares\n- Cubiertas nuevas",
-      "estadoInventario": "reservado",
+      "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/d6f1ec64-dd07-4bab-bdf3-e3f1b0f58f23.jpg"
     },
     {
@@ -8818,6 +8818,19 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "920db8d4-983b-4564-bdfd-fe4fadf40f50",
+      "vehiculoId": 124,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:37:57.859Z",
+      "mes": "2026-12",
+      "estadoAnterior": "reservado",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado",
+        "estadoInventario"
       ]
     }
   ],
