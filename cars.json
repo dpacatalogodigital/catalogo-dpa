@@ -4833,12 +4833,12 @@
         "/catalogo-dpa/imagenes/vehiculos/bceda03a-cc16-4625-872a-af9a58056492.jpg",
         "/catalogo-dpa/imagenes/vehiculos/2a220a8a-1351-4607-9ff2-fc2d16138f0c.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-06T17:14:09.316Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-06T17:14:09.316Z",
+      "fechaUltimaModificacion": "2026-12-15T18:39:27.483Z",
       "marca": "FORD",
       "modelo": "Ranger 2.0 Bi-Turbo Limited 4x4",
       "tipo": "Pick-Up",
@@ -8850,6 +8850,18 @@
       "vehiculoId": 126,
       "tipo": "modificacion",
       "fecha": "2026-12-15T18:39:01.148Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "0195da7a-4c42-4d8a-8886-3507e7bc29d9",
+      "vehiculoId": 128,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:39:27.483Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
