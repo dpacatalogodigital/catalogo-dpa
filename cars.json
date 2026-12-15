@@ -4967,10 +4967,53 @@
       "descripcion": "- Motor 1.6 16v distribución con cadena\n- Alzacristales delanteros y espejos eléctricos \n- Aire acondicionado \n- Airbags frontales\n- Stereo con BT/USB\n- Llantas de aleación \n- Faros auxiliares \n- ABS\n- Cubiertas muy buenas\n- GNC 5ta generación tubo de 14 mts",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/426d76d5-ce75-4a82-bf58-194873a85073.jpg"
+    },
+    {
+      "id": 132,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/3306c94a-3d96-4a86-8db5-aa8f6b99acd8.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/7d686bdc-6b44-4a04-a05c-812795f410fb.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0895a4d4-4516-469e-a98b-49114ec2c45c.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2d54f274-14c9-4c69-ac01-86ff32ec1501.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/47200b73-7d47-49a0-bda5-b84e95cfe653.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/721babca-4506-48e5-8310-7e9b0ce82084.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ccdb8266-b531-45a3-ba5a-47d9b90b2094.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/734d73fa-b036-41e1-85a6-0a7104dda35d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b3023832-787f-4707-8254-0ea156a42721.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f41a50bb-0de7-470d-9cf2-728db89bc534.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/bfdc75f2-62d2-41a1-8592-2474c9f7cd60.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5c4e4aea-0960-4498-9b01-628a18d472f6.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/087d36e1-ce18-4bed-ba38-77af476f7353.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/dd7d8e22-7076-4e5e-9379-366ad8c5a37d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/3de53080-306a-4341-a355-54e35b71ada9.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b86006ae-b468-4fb0-b5a1-28e5804903f1.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/7552be78-f8bb-4d8c-ad10-9a90b39785f3.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/815c9fbd-c331-400a-852f-4bc8b7963d39.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/3a73484d-c70c-42aa-ac29-4d791700602b.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/3e021abb-cf55-45c3-8824-77fe28e350d9.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/4c18227c-68e7-4001-b235-f23835f2b0fc.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-15T18:26:11.834Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-15T18:26:11.834Z",
+      "marca": "PEUGEOT",
+      "modelo": "208 GT 1.0 Turbo T200 CVT",
+      "tipo": "Hatch",
+      "anio": 2025,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "AT - Nafta",
+      "precio": "17000",
+      "descripcion": "* Motor 1.0 turbo naftero de 3 cilindros\n* 120 CV de potencia y 200 Nm de torque\n* Caja automática CVT con 7 marchas simuladas\n* Dirección asistida eléctrica\n* Apenas 17.000 km\n* Distribución por cadena\n* Climatizador automático digital\n* Techo panorámico Cielo\n* Tapizados en cuero con costuras verdes exclusivas GT\n* Volante deportivo multifunción con insignia GT\n* Peugeot i-Cockpit con instrumental digital 3D\n* Pantalla multimedia táctil de 10”\n* Apple CarPlay y Android Auto inalámbricos\n* Cargador inalámbrico de celular\n* Acceso sin llave y arranque por botón\n* Control de velocidad crucero y limitador\n* Cámara de retroceso Visio Park 180°\n* Sensores de estacionamiento traseros\n* Alerta de riesgo de colisión\n* Frenado autónomo de emergencia\n* Asistente de mantenimiento de carril\n* Reconocimiento de señales de límite de velocidad\n* Alerta de fatiga del conductor\n* Sensor de lluvia y encendido automático de luces\n* Asistente de luces altas automáticas\n* Control de estabilidad y tracción\n* Asistente de arranque en pendiente\n* 6 airbags\n* Anclajes ISOFIX\n* Ópticas delanteras Full LED\n* Llantas de aleación diamantadas de 17”\n* Pasarruedas en negro brillante\n* Alerón trasero y salida de escape cromada\n* Estética exterior exclusiva GT",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/3306c94a-3d96-4a86-8db5-aa8f6b99acd8.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 132,
+  "nextId": 133,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -8624,6 +8667,31 @@
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "7fdee18c-48c1-485c-aa33-47592c3a414c",
+      "vehiculoId": 132,
+      "tipo": "alta",
+      "fecha": "2026-12-15T18:26:11.834Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
         "estadoInventario"
       ]
     }
