@@ -4517,12 +4517,12 @@
         "/catalogo-dpa/imagenes/vehiculos/aea361d6-e0ef-41c3-addd-48843c13ddfb.jpg",
         "/catalogo-dpa/imagenes/vehiculos/670abee7-dfa2-43bc-a3ff-df4ac0d5eaaf.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-30T20:26:35.589Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-30T20:26:35.589Z",
+      "fechaUltimaModificacion": "2026-12-15T18:32:04.660Z",
       "marca": "TOYOTA",
       "modelo": "Hilux 2.4 SR 4x2",
       "tipo": "Pick-Up",
@@ -8765,6 +8765,18 @@
       "vehiculoId": 119,
       "tipo": "modificacion",
       "fecha": "2026-12-15T18:31:38.396Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "4df495dc-4b6f-49b5-9834-f1e408c29f98",
+      "vehiculoId": 120,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:32:04.660Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
