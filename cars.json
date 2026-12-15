@@ -4714,12 +4714,12 @@
         "/catalogo-dpa/imagenes/vehiculos/fb72bd5a-e264-4350-a884-30333562f0c7.jpg",
         "/catalogo-dpa/imagenes/vehiculos/d8da873a-cc82-4230-80c0-a8b9e8a49fb9.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-03T19:07:50.709Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-03T19:07:50.709Z",
+      "fechaUltimaModificacion": "2026-12-15T18:38:32.624Z",
       "marca": "FORD",
       "modelo": "Ranger 3.0 V6 Limited+ 4x4",
       "tipo": "Pick-Up",
@@ -8831,6 +8831,18 @@
       "campos": [
         "recienLlegado",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "c9c00e2a-073e-40a4-8eb3-601e54c8c7ed",
+      "vehiculoId": 125,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:38:32.624Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
       ]
     }
   ],
