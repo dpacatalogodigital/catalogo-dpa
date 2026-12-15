@@ -5151,9 +5151,9 @@
       "fechaAlta": "2026-12-15T19:06:29.178Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T19:06:29.178Z",
+      "fechaUltimaModificacion": "2026-12-15T19:06:56.221Z",
       "marca": "TOYOTA",
-      "modelo": "orolla 1.8 XEi Pack",
+      "modelo": "Corolla 1.8 XEi Pack",
       "tipo": "Hatch",
       "anio": 2018,
       "kilometros": 100000,
@@ -9070,6 +9070,18 @@
         "imagenes",
         "portada",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "b545f291-0a22-4b9b-9ea7-53665139a735",
+      "vehiculoId": 136,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T19:06:56.221Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "modelo"
       ]
     }
   ],
