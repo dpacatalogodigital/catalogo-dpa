@@ -4557,12 +4557,12 @@
         "/catalogo-dpa/imagenes/vehiculos/b83cc37a-439d-46cf-96b5-a9bed3e13f23.jpg",
         "/catalogo-dpa/imagenes/vehiculos/15d7eb35-d4cc-41e7-93e7-cf109f5f9824.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-30T20:42:41.113Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-30T20:42:41.113Z",
+      "fechaUltimaModificacion": "2026-12-15T18:32:28.615Z",
       "marca": "VOLKSWAGEN",
       "modelo": "Amarok V6 3.0 Highline 4x4 258 cv",
       "tipo": "Pick-Up",
@@ -8777,6 +8777,18 @@
       "vehiculoId": 120,
       "tipo": "modificacion",
       "fecha": "2026-12-15T18:32:04.660Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "009ee305-d461-48cd-92e1-90f085fd8095",
+      "vehiculoId": 121,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:32:28.615Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
