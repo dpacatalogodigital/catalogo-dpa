@@ -1,13 +1,7 @@
 {
   "version": 1,
   "teamImage": "/catalogo-dpa/imagenes/equipo/equipo-dpa.jpeg",
-  "flyers": [
-    {
-      "id": "4a10e4a4-af27-450e-b2fb-7e93fde3d0e1",
-      "title": "WhatsApp Image 2026-11-18 at 6.17.07 PM",
-      "image": "/catalogo-dpa/imagenes/proximos/4a10e4a4-af27-450e-b2fb-7e93fde3d0e1.jpg"
-    }
-  ],
+  "flyers": [],
   "links": {
     "instagram": "https://www.instagram.com/daponteautomotores?stkn=MXB1NHpnMTJoejJodg==",
     "facebook": "https://www.facebook.com/share/1HcFxneZoa/",
