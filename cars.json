@@ -4753,12 +4753,12 @@
         "/catalogo-dpa/imagenes/vehiculos/47c8139e-24f1-48f5-aa99-16e1357fa074.jpg",
         "/catalogo-dpa/imagenes/vehiculos/6b5e4506-6551-4701-b9dc-3bdbea8921a6.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-03T19:11:41.929Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-03T19:11:41.929Z",
+      "fechaUltimaModificacion": "2026-12-15T18:39:01.148Z",
       "marca": "TOYOTA",
       "modelo": "Yaris 1.5 XLS 5 puertas",
       "tipo": "Hatch",
@@ -8838,6 +8838,18 @@
       "vehiculoId": 125,
       "tipo": "modificacion",
       "fecha": "2026-12-15T18:38:32.624Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "e1f1ceb8-6857-4230-b651-fbff23b82f92",
+      "vehiculoId": 126,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:39:01.148Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
