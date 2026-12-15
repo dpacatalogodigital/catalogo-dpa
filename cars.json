@@ -5085,10 +5085,49 @@
       "descripcion": "* Motor 1.6 naftero de 16 válvulas\n* 107 CV de potencia y 142 Nm de torque\n* Distribución por cadena\n* Equipo de GNC\n* Dirección asistida eléctrica\n* Aire acondicionado\n* Pantalla multimedia\n* Cámara de retroceso\n* Sensores de estacionamiento\n* Levantavidrios eléctricos delanteros\n* Cierre centralizado de puertas\n* Volante regulable en altura\n* Frenos ABS con distribución electrónica de frenado (EBD)\n* Asistencia de frenado de emergencia (BA)\n* Doble airbag frontal\n* Inmovilizador electrónico de motor\n* Limpia y lavaluneta trasero\n* Llantas de 14”",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/74330ab3-eeeb-4577-a76e-6b64458a9d39.jpg"
+    },
+    {
+      "id": 135,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/d7397fa3-14cd-42d6-9dbd-daa84c0d389e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/bf0c3da6-381d-4144-88a4-777d79936dd4.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/94a58ce9-0018-4474-b1cc-5f486d2416de.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/d1b84738-e007-4249-92b3-6b669782dee0.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0aecf4b9-3872-48f3-abfb-996189371f13.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/98e7760b-b774-44ae-bd89-f80c3620af8e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/58f1ead9-7341-4722-8398-1fc417b0b605.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b1c53fa6-ba1d-417f-901e-ee3b7f86b8d4.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/6857a93a-bf1e-4e11-ac53-1aeb6c74339d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1bf9107a-394c-416f-bcd5-efdc9b861f92.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/78a23222-cbce-4f33-b14a-7f8a248f02df.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/6c9cf22a-a9a2-4a8a-a56a-c8007a9a7cee.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e17941f2-7e7c-4462-8242-e11e03408dae.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0665a21b-41e3-4923-8a03-c6c708ad6376.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f749af7c-2a6c-4d59-8a77-77337cf3b45c.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b92c558b-c500-4f6a-ad63-94c7c52f206a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ae2d6fbf-db77-49a7-a1ab-d8fb2004258e.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-15T19:00:14.860Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-15T19:00:14.860Z",
+      "marca": "FORD",
+      "modelo": " Focus 1.6 S 4 Puertas",
+      "tipo": "Sedán",
+      "anio": 2016,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "MT5 - Nafta",
+      "precio": "",
+      "descripcion": "- Versión: S, entrada de gama. Sedan 4 puertas.\n- Motor: 1.6 Sigma Ti-VCT nafta, 125 CV, 159 Nm de torque. Tracción delantera\n- Confort: Aire acondicionado manual. Dirección eléctrica progresiva. Levantavidrios eléctricos x4. Espejos exteriores eléctricos. Cierre centralizado con comando a distancia. Volante multifunción regulable en altura y profundidad. Butaca conductor con regulación en altura. \n- Tecnología: Sistema de conectividad SYNC® con control por voz. Equipo de audio AM/FM/CD/MP3 con comandos satelitales al volante. 4 a 6 parlantes. Conexión auxiliar y USB. Computadora de a bordo\n- Seguridad: 2 airbags frontales. ABS con distribución electrónica EBD y asistencia de frenado de emergencia. Cinturones inerciales de 3 puntos en todas las plazas. Anclajes ISOFIX. Alarma e inmovilizador de motor. Tercera luz de stop. Autobloqueo de puertas en movimiento\n- Exterior: Restyling L/15. Llantas de aleación 16\". Faros antiniebla delanteros y traseros. Espejos color carrocería. Manijas color carrocería",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/d7397fa3-14cd-42d6-9dbd-daa84c0d389e.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 135,
+  "nextId": 136,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -8942,6 +8981,31 @@
         "datos",
         "precio",
         "descripcion"
+      ]
+    },
+    {
+      "id": "74cf90aa-f873-4a23-a0c1-a1a98412e924",
+      "vehiculoId": 135,
+      "tipo": "alta",
+      "fecha": "2026-12-15T19:00:14.860Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
