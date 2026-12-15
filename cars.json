@@ -4478,12 +4478,12 @@
         "/catalogo-dpa/imagenes/vehiculos/626b60a4-e96f-4bc6-822c-0d92198ea385.jpg",
         "/catalogo-dpa/imagenes/vehiculos/31073707-994b-4c7e-aa1d-261c30b5ff42.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-30T20:23:46.857Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-30T20:23:46.857Z",
+      "fechaUltimaModificacion": "2026-12-15T18:31:38.396Z",
       "marca": "FORD",
       "modelo": "Focus III 1.6 S 5 Puertas",
       "tipo": "Hatch",
@@ -8758,6 +8758,18 @@
         "imagenes",
         "portada",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "b0caaf2d-ad47-426f-bcc6-6e0425df5c7a",
+      "vehiculoId": 119,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:31:38.396Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
       ]
     }
   ],
