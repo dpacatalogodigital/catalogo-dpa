@@ -4596,12 +4596,12 @@
         "/catalogo-dpa/imagenes/vehiculos/6b562f45-308b-49ee-bdd5-2115ad7727f2.jpg",
         "/catalogo-dpa/imagenes/vehiculos/9bfa8116-23e8-400a-97b5-691f1928f00c.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-30T21:04:09.260Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-30T21:04:09.260Z",
+      "fechaUltimaModificacion": "2026-12-15T18:32:53.392Z",
       "marca": "PEUGEOT",
       "modelo": " 208 1.6 Feline Tiptronic",
       "tipo": "Hatch",
@@ -8789,6 +8789,18 @@
       "vehiculoId": 121,
       "tipo": "modificacion",
       "fecha": "2026-12-15T18:32:28.615Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "f22d3f16-4352-4689-b13b-ca6d9b9527a3",
+      "vehiculoId": 122,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:32:53.392Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
