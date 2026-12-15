@@ -4635,12 +4635,12 @@
         "/catalogo-dpa/imagenes/vehiculos/eaf31721-dad3-4cc2-ae0c-58a3f2dabf9f.jpg",
         "/catalogo-dpa/imagenes/vehiculos/c8b97bea-eb1b-4ebb-9d8c-9398da2e9321.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-03T18:52:13.800Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-03T18:52:13.800Z",
+      "fechaUltimaModificacion": "2026-12-15T18:33:10.194Z",
       "marca": "CITROËN",
       "modelo": "C3 1.6 VTi Feel",
       "tipo": "Hatch",
@@ -8801,6 +8801,18 @@
       "vehiculoId": 122,
       "tipo": "modificacion",
       "fecha": "2026-12-15T18:32:53.392Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "fa92f4be-0564-4664-a88f-ad6eac83cc60",
+      "vehiculoId": 123,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:33:10.194Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
