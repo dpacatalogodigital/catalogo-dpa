@@ -5163,10 +5163,50 @@
       "descripcion": "- Motor 1.8 naftero Dual VVT-i de 140 CV\n- Distribución por cadena\n- Dirección asistida  eléctrica\n- Climatizador automático digital\n- Tapizados en cuero\n- Volante multifunción revestido en cuero\n- Control de velocidad crucero\n- Pantalla multimedia táctil de 7”\n- Navegador GPS, Bluetooth y USB\n- Cámara de retroceso\n- Computadora de a bordo con display color de 4,2”\n- Espejos exteriores con regulación y rebatimiento eléctrico\n- Espejo retrovisor interior fotocromático\n- Encendido automático de luces\n- Levantavidrios eléctricos en las cuatro puertas\n- Ópticas delanteras Bi-LED\n- Faros traseros LED\n- Faros antiniebla\n- Llantas de aleación de 16”\n- Control de estabilidad y tracción\n- Asistente de arranque en pendiente\n- Frenos a disco en las cuatro ruedas\n- ABS con distribución electrónica y asistencia de frenado\n- 7 airbags\n- Anclajes ISOFIX",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/3e84840a-10f4-418a-b964-39ddb06588c4.jpg"
+    },
+    {
+      "id": 137,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/769e236e-19f2-4945-adaf-32d4c12d4b14.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0c52b1b8-6dec-4746-9702-b108b7913658.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/107943d8-adb1-4f87-8555-10f820ca7deb.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2a9f26d9-0a52-47e4-a070-a26d5b5f0a15.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0d36d403-175c-4921-b885-f7c169b2189e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/16ead84c-3370-4f44-8682-ac75f4b3d89f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/709c51aa-cf82-4dee-bece-39d417511e17.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/83f2c780-27c6-4c84-981d-267619d9d875.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1a62b7ce-12ec-45af-8fb6-b8bd1e5f0be6.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e6470742-f1fb-4bd1-ad79-41f97c8022fd.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/489bf06c-44af-4f26-afd2-e97fbac9a010.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0a68aaca-b9d7-4081-99a7-9aecd614b2aa.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/64b960a3-e39a-425a-bad9-a5991e960661.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e94f818b-09e2-430a-9f65-eaf917d44f63.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/fb0e0096-483b-4ced-9899-aff52dbd336c.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/527801f4-9a6d-44ea-81c6-75be73f190d4.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/70d080d4-d146-42b8-a4cd-474a19590f76.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/835bf4e8-9d31-4efb-a8fa-799b01f0827a.jpg"
+      ],
+      "recienLlegado": false,
+      "sale": false,
+      "fechaAlta": "2026-12-15T19:09:16.786Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-15T19:09:16.786Z",
+      "marca": "FIAT",
+      "modelo": " Toro 2.0 Freedom 4x4 Pk. Extreme",
+      "tipo": "Pick-Up",
+      "anio": 2017,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "MT - Diesel",
+      "precio": "",
+      "descripcion": "- Alzacristales y espejos eléctricos \n- Tapizados de cuero\n- Volante multifuncion\n- Pantalla multimedia con navegador y camara de retroceso \n- Climatizador automático \n- Velocidad crucero \n- Faros auxiliares \n- Sensores de estacionamiento",
+      "estadoInventario": "reservado",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/769e236e-19f2-4945-adaf-32d4c12d4b14.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 137,
+  "nextId": 138,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -9082,6 +9122,31 @@
       "estadoPosterior": "activo",
       "campos": [
         "modelo"
+      ]
+    },
+    {
+      "id": "ca21927c-ea98-48e8-a9b7-962bd8996b0e",
+      "vehiculoId": 137,
+      "tipo": "alta",
+      "fecha": "2026-12-15T19:09:16.786Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "reservado",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
