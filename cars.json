@@ -5050,10 +5050,45 @@
       "descripcion": "* Motor 2.3 Bi-Turbo diésel de 190 CV y 450 Nm de torque\n* Tracción 4x4 con reductora y selector electrónico\n* Bloqueo de diferencial trasero\n* Suspensión trasera Multilink con eje rígido y resortes helicoidales\n* Frenos a disco en las cuatro ruedas\n* Climatizador automático bizona\n* Tapizados en cuero con insignias exclusivas PRO-4X\n* Techo solar eléctrico\n* Volante multifunción revestido en cuero\n* Control de velocidad crucero\n* Instrumental con pantalla color de 7”\n* Sistema multimedia Nissan Connect de 8”\n* Apple CarPlay y Android Auto\n* Acceso sin llave y arranque por botón\n* Monitor de visión periférica 360° con detección de objetos en movimiento\n* Sensores de estacionamiento traseros\n* Alerta de colisión frontal y frenado autónomo de emergencia\n* Alerta de cambio involuntario de carril\n* Alerta de punto ciego\n* Alerta de tráfico cruzado trasero\n* Monitor de fatiga del conductor\n* Asistente de luces altas automáticas\n* Control de estabilidad y tracción\n* Asistente de arranque en pendiente y control de descenso\n* 6 airbags\n* Anclajes ISOFIX\n* Ópticas delanteras Signature LED\n* Faros antiniebla LED\n* Espejos eléctricos, rebatibles automáticamente y calefaccionados\n* Llantas de aleación negras de 17”\n* Neumáticos All Terrain 255/65 R17\n* Parrilla Piano Black\n* Estribos laterales negros\n* Barra deportiva exclusiva PRO-4X\n* Protección inferior de motor\n* Detalles estéticos exclusivos PRO-4X",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/616f3656-bf93-411f-b53f-bd69851ceb1a.jpg"
+    },
+    {
+      "id": 134,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/74330ab3-eeeb-4577-a76e-6b64458a9d39.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f3415b1a-2c8a-4b0a-8999-bcc43a76e1c5.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f3011813-83f5-4ee2-9b73-c50198b84939.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ef1510de-a5b7-427d-9269-7ef6f638b4a9.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/478785c1-085e-42b2-b559-bd02e353560f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/349c2b6c-f21d-471b-85b2-eb237c6a22f4.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/79bab14d-3f43-4997-9ffd-014ad706c1bd.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c939b6f4-0c6d-4288-b179-933cd79265c2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/57adf276-0611-4796-bf0d-6fa620e23c19.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1f4eee1a-d332-471e-b54e-803409fce8cc.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f87a6d38-c346-4075-b7c2-bcd05c49de12.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/aca3dbc7-b7e1-4aab-b2c5-f60764a5670e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/8328e032-d146-4ec4-8052-ecedf0090d34.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-15T18:45:04.060Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-15T18:45:04.060Z",
+      "marca": "NISSAN",
+      "modelo": "March 1.6 Active Pure Drive ",
+      "tipo": "Hatch",
+      "anio": 2020,
+      "kilometros": 100000,
+      "condicion": "usado",
+      "datos": "MT5 - Nafta/GNC",
+      "precio": "",
+      "descripcion": "* Motor 1.6 naftero de 16 válvulas\n* 107 CV de potencia y 142 Nm de torque\n* Distribución por cadena\n* Equipo de GNC\n* Dirección asistida eléctrica\n* Aire acondicionado\n* Pantalla multimedia\n* Cámara de retroceso\n* Sensores de estacionamiento\n* Levantavidrios eléctricos delanteros\n* Cierre centralizado de puertas\n* Volante regulable en altura\n* Frenos ABS con distribución electrónica de frenado (EBD)\n* Asistencia de frenado de emergencia (BA)\n* Doble airbag frontal\n* Inmovilizador electrónico de motor\n* Limpia y lavaluneta trasero\n* Llantas de 14”",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/74330ab3-eeeb-4577-a76e-6b64458a9d39.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 134,
+  "nextId": 135,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -8867,6 +8902,31 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "89ed2879-2f2b-4d7d-b488-613a161e2b8e",
+      "vehiculoId": 134,
+      "tipo": "alta",
+      "fecha": "2026-12-15T18:45:04.060Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
