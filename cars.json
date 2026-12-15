@@ -4998,16 +4998,16 @@
       "fechaAlta": "2026-12-15T18:26:11.834Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T18:26:11.834Z",
+      "fechaUltimaModificacion": "2026-12-15T18:47:09.763Z",
       "marca": "PEUGEOT",
       "modelo": "208 GT 1.0 Turbo T200 CVT",
       "tipo": "Hatch",
       "anio": 2025,
-      "kilometros": null,
+      "kilometros": 17000,
       "condicion": "usado",
-      "datos": "AT - Nafta",
-      "precio": "17000",
-      "descripcion": "* Motor 1.0 turbo naftero de 3 cilindros\n* 120 CV de potencia y 200 Nm de torque\n* Caja automática CVT con 7 marchas simuladas\n* Dirección asistida eléctrica\n* Apenas 17.000 km\n* Distribución por cadena\n* Climatizador automático digital\n* Techo panorámico Cielo\n* Tapizados en cuero con costuras verdes exclusivas GT\n* Volante deportivo multifunción con insignia GT\n* Peugeot i-Cockpit con instrumental digital 3D\n* Pantalla multimedia táctil de 10”\n* Apple CarPlay y Android Auto inalámbricos\n* Cargador inalámbrico de celular\n* Acceso sin llave y arranque por botón\n* Control de velocidad crucero y limitador\n* Cámara de retroceso Visio Park 180°\n* Sensores de estacionamiento traseros\n* Alerta de riesgo de colisión\n* Frenado autónomo de emergencia\n* Asistente de mantenimiento de carril\n* Reconocimiento de señales de límite de velocidad\n* Alerta de fatiga del conductor\n* Sensor de lluvia y encendido automático de luces\n* Asistente de luces altas automáticas\n* Control de estabilidad y tracción\n* Asistente de arranque en pendiente\n* 6 airbags\n* Anclajes ISOFIX\n* Ópticas delanteras Full LED\n* Llantas de aleación diamantadas de 17”\n* Pasarruedas en negro brillante\n* Alerón trasero y salida de escape cromada\n* Estética exterior exclusiva GT",
+      "datos": "AT7 - Nafta",
+      "precio": "",
+      "descripcion": "* Motor 1.0 turbo naftero de 3 cilindros\n* 120 CV de potencia y 200 Nm de torque\n* Caja automática CVT con 7 marchas simuladas\n* Dirección asistida eléctrica\n* Distribución por cadena\n* Climatizador automático digital\n* Techo panorámico Cielo\n* Tapizados en cuero con costuras verdes exclusivas GT\n* Volante deportivo multifunción con insignia GT\n* Peugeot i-Cockpit con instrumental digital 3D\n* Pantalla multimedia táctil de 10”\n* Apple CarPlay y Android Auto inalámbricos\n* Cargador inalámbrico de celular\n* Acceso sin llave y arranque por botón\n* Control de velocidad crucero y limitador\n* Cámara de retroceso Visio Park 180°\n* Sensores de estacionamiento traseros\n* Alerta de riesgo de colisión\n* Frenado autónomo de emergencia\n* Asistente de mantenimiento de carril\n* Reconocimiento de señales de límite de velocidad\n* Alerta de fatiga del conductor\n* Sensor de lluvia y encendido automático de luces\n* Asistente de luces altas automáticas\n* Control de estabilidad y tracción\n* Asistente de arranque en pendiente\n* 6 airbags\n* Anclajes ISOFIX\n* Ópticas delanteras Full LED\n* Llantas de aleación diamantadas de 17”\n* Pasarruedas en negro brillante\n* Alerón trasero y salida de escape cromada\n* Estética exterior exclusiva GT",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/3306c94a-3d96-4a86-8db5-aa8f6b99acd8.jpg"
     },
@@ -8927,6 +8927,21 @@
         "imagenes",
         "portada",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "9b7cdd5e-51cb-455c-8817-c994fa53211e",
+      "vehiculoId": 132,
+      "tipo": "modificacion",
+      "fecha": "2026-12-15T18:47:09.763Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "kilometros",
+        "datos",
+        "precio",
+        "descripcion"
       ]
     }
   ],
