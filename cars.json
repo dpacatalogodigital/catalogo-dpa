@@ -484,11 +484,11 @@
       "kilometros": 100000,
       "marca": "FIAT",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-05-23-at-12.10.43-pm.jpeg-1789060003072-0",
-      "estadoInventario": "vendido",
+      "estadoInventario": "activo",
       "fechaAlta": null,
       "fechaBaja": "2026-12-14T15:24:35.705Z",
-      "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-14T15:24:35.705Z"
+      "fechaReingreso": "2026-12-16T13:08:03.735Z",
+      "fechaUltimaModificacion": "2026-12-16T13:08:03.735Z"
     },
     {
       "imagenes": [
@@ -9210,6 +9210,18 @@
         "descripcion",
         "imagenes",
         "portada",
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "e4f20260-3a20-418e-9068-a482b50c0660",
+      "vehiculoId": 17,
+      "tipo": "reingreso",
+      "fecha": "2026-12-16T13:08:03.735Z",
+      "mes": "2026-12",
+      "estadoAnterior": "vendido",
+      "estadoPosterior": "activo",
+      "campos": [
         "estadoInventario"
       ]
     }
