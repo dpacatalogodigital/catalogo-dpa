@@ -1,7 +1,18 @@
 {
   "version": 1,
   "teamImage": "/catalogo-dpa/imagenes/equipo/equipo-dpa.jpeg",
-  "flyers": [],
+  "flyers": [
+    {
+      "id": "1106891c-8056-444a-b4b7-188eb7ae21d9",
+      "title": "120644",
+      "image": "/catalogo-dpa/imagenes/proximos/1106891c-8056-444a-b4b7-188eb7ae21d9.png"
+    },
+    {
+      "id": "c60a095c-decc-4f72-952f-83ef2408b764",
+      "title": "120657",
+      "image": "/catalogo-dpa/imagenes/proximos/c60a095c-decc-4f72-952f-83ef2408b764.png"
+    }
+  ],
   "links": {
     "instagram": "https://www.instagram.com/daponteautomotores?stkn=MXB1NHpnMTJoejJodg==",
     "facebook": "https://www.facebook.com/share/1HcFxneZoa/",
