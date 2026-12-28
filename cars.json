@@ -4993,12 +4993,12 @@
         "/catalogo-dpa/imagenes/vehiculos/3e021abb-cf55-45c3-8824-77fe28e350d9.jpg",
         "/catalogo-dpa/imagenes/vehiculos/4c18227c-68e7-4001-b235-f23835f2b0fc.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T18:26:11.834Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T18:47:09.763Z",
+      "fechaUltimaModificacion": "2026-12-28T19:40:42.002Z",
       "marca": "PEUGEOT",
       "modelo": "208 GT 1.0 Turbo T200 CVT",
       "tipo": "Hatch",
@@ -9380,6 +9380,18 @@
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "38cf9117-af8e-408c-90f7-7ff0154ab730",
+      "vehiculoId": 132,
+      "tipo": "modificacion",
+      "fecha": "2026-12-28T19:40:42.002Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
       ]
     }
   ],
