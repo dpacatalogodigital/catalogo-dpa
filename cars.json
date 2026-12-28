@@ -3316,9 +3316,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-10-14T17:56:17.380Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:12:05.193Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-10-14T17:56:17.380Z",
+      "fechaUltimaModificacion": "2026-12-28T19:12:05.193Z",
       "marca": "NISSAN",
       "modelo": "Sentra 2.0 Advance",
       "tipo": "Sedán",
@@ -3328,7 +3328,7 @@
       "datos": "MT - Nafta",
       "precio": "",
       "descripcion": "",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/500e8679-466a-4711-8739-76d819118b05.jpg"
     },
     {
@@ -9291,6 +9291,18 @@
       "vehiculoId": 96,
       "tipo": "baja",
       "fecha": "2026-12-28T19:10:15.065Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "2b69cacf-1039-4bc9-b886-28e122c7251d",
+      "vehiculoId": 89,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:12:05.193Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
