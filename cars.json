@@ -1426,11 +1426,11 @@
       "datos": "Nafta - Manual",
       "marca": "RENAULT",
       "portada": "/catalogo-dpa/imagenes/vehiculos/3e557a58-f6f5-406f-8666-977eaa2eeb05.jpg-1789069278331-0",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "fechaAlta": null,
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:16:06.716Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": null
+      "fechaUltimaModificacion": "2026-12-28T19:16:06.716Z"
     },
     {
       "imagenes": [
@@ -9318,6 +9318,18 @@
       "mes": "2026-12",
       "estadoAnterior": "vendido",
       "estadoPosterior": "reingreso",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "3bbad68d-3d78-4580-8707-cde450ee20ea",
+      "vehiculoId": 40,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:16:06.716Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
       ]
