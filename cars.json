@@ -5189,9 +5189,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T19:09:16.786Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:06:39.401Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T19:09:16.786Z",
+      "fechaUltimaModificacion": "2026-12-28T19:06:39.401Z",
       "marca": "FIAT",
       "modelo": " Toro 2.0 Freedom 4x4 Pk. Extreme",
       "tipo": "Pick-Up",
@@ -5201,7 +5201,7 @@
       "datos": "MT - Diesel",
       "precio": "",
       "descripcion": "- Alzacristales y espejos eléctricos \n- Tapizados de cuero\n- Volante multifuncion\n- Pantalla multimedia con navegador y camara de retroceso \n- Climatizador automático \n- Velocidad crucero \n- Faros auxiliares \n- Sensores de estacionamiento",
-      "estadoInventario": "reservado",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/769e236e-19f2-4945-adaf-32d4c12d4b14.jpg"
     },
     {
@@ -9272,6 +9272,18 @@
       "estadoPosterior": "activo",
       "campos": [
         "anio"
+      ]
+    },
+    {
+      "id": "f648b1bd-e357-426a-aa70-46d2bea9db03",
+      "vehiculoId": 137,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:06:39.401Z",
+      "mes": "2026-12",
+      "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
       ]
     }
   ],
