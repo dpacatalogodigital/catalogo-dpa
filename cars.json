@@ -478,7 +478,7 @@
       "recienLlegado": false,
       "condicion": "usado",
       "descripcion": "Aire acondicionado, dirección hidráulica, alzacristales delanteros y espejos eléctricos. Faros auxiliares y llantas de aleación.",
-      "anio": 2022,
+      "anio": 2015,
       "tipo": "Hatch",
       "id": 17,
       "kilometros": 100000,
@@ -488,7 +488,7 @@
       "fechaAlta": null,
       "fechaBaja": "2026-12-14T15:24:35.705Z",
       "fechaReingreso": "2026-12-16T13:08:03.735Z",
-      "fechaUltimaModificacion": "2026-12-16T13:08:03.735Z"
+      "fechaUltimaModificacion": "2026-12-28T19:05:39.235Z"
     },
     {
       "imagenes": [
@@ -9260,6 +9260,18 @@
       "estadoPosterior": "reservado",
       "campos": [
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "35907fca-aee1-4333-8061-9656018a547e",
+      "vehiculoId": 17,
+      "tipo": "modificacion",
+      "fecha": "2026-12-28T19:05:39.235Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "anio"
       ]
     }
   ],
