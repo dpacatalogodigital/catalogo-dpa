@@ -3584,9 +3584,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-03T22:01:29.379Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:10:15.065Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-13T12:17:03.172Z",
+      "fechaUltimaModificacion": "2026-12-28T19:10:15.065Z",
       "marca": "HONDA",
       "modelo": "CR-V 2.4 LX 4x2",
       "tipo": "SUV",
@@ -3596,7 +3596,7 @@
       "datos": "Nafta - AT ",
       "precio": "",
       "descripcion": "Motor 2.4 de 170 CV con GNC, automática de 5 velocidades, aire acondicionado, dirección asistida, control crucero, alzacristales x4 y espejos eléctricos, cierre remoto, llantas de aleación, ABS, 2 airbags e ISOFIX.",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/1db08eff-680b-4427-9a9e-d9294a928d5b.jpg"
     },
     {
@@ -9281,6 +9281,18 @@
       "fecha": "2026-12-28T19:06:39.401Z",
       "mes": "2026-12",
       "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "4ac2deed-ac1a-4e65-9a71-f90ccce5d25e",
+      "vehiculoId": 96,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:10:15.065Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
