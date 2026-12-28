@@ -5325,30 +5325,30 @@
     {
       "id": 141,
       "imagenes": [
-        "/catalogo-dpa/imagenes/vehiculos/67d821a1-c192-4d8d-88b0-a52b652819a1.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/68f7c380-b23c-4b4b-ac41-e511cb84edfc.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/e6316e80-1e55-4772-8fdd-98ae19500dfa.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/7f8c29cc-8211-4d99-9e30-7b2e68500d7c.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/c9e542a2-5295-474f-bc63-e5d48ba0ef66.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/97adb420-f781-4fdd-ba22-7a5380ae81f5.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/58018c7f-89dd-4f75-85bb-e8dbde640e95.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/f06eef4f-a999-4399-bc9a-080ebc9b97ed.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/ef277a8f-621e-47b6-baed-d2fe25291e5a.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/3d07c059-fe4b-460c-a810-21127776f094.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/dc5f63d3-452c-4534-a5bc-9e675f5add63.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/02ea6ba1-9b1a-4316-ac70-93b869cbc587.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/fda30f69-5a4e-4a5f-937f-ce9e583c0bbd.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/3cb9bc96-1e26-410b-a506-a3c615365ecd.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/b5f210aa-4dde-4914-878b-9642b7aaa817.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/7461b6b4-d39e-440e-bba1-e4586f7c83c2.jpg",
-        "/catalogo-dpa/imagenes/vehiculos/0930eb78-e08d-45de-b847-d89f1cfcef52.jpg"
+        "/catalogo-dpa/imagenes/vehiculos/ba61f508-eab8-41ff-a613-8cdbbfd96cad.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2950e959-e638-44fb-a8a2-42382556f992.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/231645cf-02c6-4b21-a3ba-e5bf472f4b1f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/35fb9a83-a4aa-43bd-b739-abbfef169fcf.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/339b73e9-3024-438e-a8c7-fa296575e3b2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/3b08fc3c-a1f9-4b70-ac23-550667c655c7.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/7a357671-6c77-4d72-a32c-d864200c0af2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/eeaa527d-7828-4e3a-a930-6489edd50efe.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/27dfc2b5-7817-4d26-bf8f-3c7fde3c9313.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0b660e47-584f-44fc-bc90-cf5b7691e15a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/889f704c-3659-4ddb-b3db-10d4f753d0b4.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ee9edead-65e6-4bdc-bd13-01262a73c18e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ba7dba27-15cf-4ecf-9f70-b5df9ea960ec.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b71a0213-b435-4389-8367-27a75d71b443.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/4ef3e784-e4bd-41c3-84d5-d28ec42eaac2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/de15f468-901c-42d3-a7bc-4dce49e8a4b5.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/4fd55d98-c8ab-4401-9f6f-f4d3727fc382.jpg"
       ],
       "recienLlegado": true,
       "sale": false,
       "fechaAlta": "2026-12-28T23:34:31.485Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-28T23:34:31.485Z",
+      "fechaUltimaModificacion": "2026-12-28T23:35:48.665Z",
       "marca": "PEUGEOT",
       "modelo": "208 1.6 Allure NAV",
       "tipo": "Hatch",
@@ -5359,7 +5359,7 @@
       "precio": "",
       "descripcion": "* Motor 1.6 VTi naftero de 115 CV\n* Dirección asistida eléctrica\n* Pantalla multimedia táctil de 7”\n* Navegador GPS integrado\n* Conectividad Bluetooth y USB\n* Aire acondicionado\n* Peugeot i-Cockpit con volante compacto\n* Comandos de audio al volante\n* Control de velocidad crucero y limitador\n* Computadora de a bordo\n* Volante regulable en altura y profundidad\n* Butaca del conductor regulable en altura\n* Levantavidrios eléctricos\n* Espejos exteriores con regulación eléctrica\n* Cierre centralizado con comando a distancia\n* Llantas de aleación de 16”\n* Faros antiniebla delanteros\n* Luces diurnas LED\n* Frenos ABS con distribución electrónica y asistencia de emergencia\n* Doble airbag frontal\n* Anclajes ISOFIX",
       "estadoInventario": "activo",
-      "portada": "/catalogo-dpa/imagenes/vehiculos/67d821a1-c192-4d8d-88b0-a52b652819a1.jpg"
+      "portada": "/catalogo-dpa/imagenes/vehiculos/ba61f508-eab8-41ff-a613-8cdbbfd96cad.jpg"
     }
   ],
   "schemaVersion": 1,
@@ -9585,6 +9585,19 @@
         "imagenes",
         "portada",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "42645adf-4d0d-4b77-a93a-1d3feb60630d",
+      "vehiculoId": 141,
+      "tipo": "modificacion",
+      "fecha": "2026-12-28T23:35:48.665Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "imagenes",
+        "portada"
       ]
     }
   ],
