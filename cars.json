@@ -4560,9 +4560,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-30T20:42:41.113Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:32:12.260Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T18:32:28.615Z",
+      "fechaUltimaModificacion": "2026-12-28T19:32:12.260Z",
       "marca": "VOLKSWAGEN",
       "modelo": "Amarok V6 3.0 Highline 4x4 258 cv",
       "tipo": "Pick-Up",
@@ -4572,7 +4572,7 @@
       "datos": "AT - Diesel",
       "precio": "",
       "descripcion": "\n* Motor V6 3.0 TDI de 258 cv con overboost\n* Transmisión automática\n* Tracción 4x4 con selector electrónico\n* Dirección asistida\n* Pantalla multimedia con conectividad\n* Cámara de visión trasera + sensores\n* Control de velocidad crucero\n* Climatizador bizona\n* Tapizados en cuero\n* Butacas con regulación electrica\n* Faros bi-xenón con LED\n* Llantas de aleación\n* Control de estabilidad + ABS + múltiples asistencias\n* Excelente estado general\n- Cubiertas nuevas",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/73fe5851-96c7-486b-a6a8-815e8acbe8cb.jpg"
     },
     {
@@ -9363,6 +9363,18 @@
       "vehiculoId": 52,
       "tipo": "baja",
       "fecha": "2026-12-28T19:30:12.888Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "23897c91-f0fa-4a03-a491-18ad19ffb7af",
+      "vehiculoId": 121,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:32:12.260Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
