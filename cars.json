@@ -1575,11 +1575,11 @@
       "datos": "Nafta - AT",
       "marca": "TOYOTA",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-05-12-at-12.17.56-pm.jpeg-1789070878966-0",
-      "estadoInventario": "vendido",
+      "estadoInventario": "reingreso",
       "fechaAlta": null,
       "fechaBaja": "2026-10-21T15:50:12.397Z",
-      "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-10-21T15:50:12.397Z"
+      "fechaReingreso": "2026-12-28T19:13:30.723Z",
+      "fechaUltimaModificacion": "2026-12-28T19:13:30.723Z"
     },
     {
       "imagenes": [
@@ -9306,6 +9306,18 @@
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "92f6bfa2-9360-4bd2-b9e5-2b5f1581d05e",
+      "vehiculoId": 44,
+      "tipo": "reingreso",
+      "fecha": "2026-12-28T19:13:30.723Z",
+      "mes": "2026-12",
+      "estadoAnterior": "vendido",
+      "estadoPosterior": "reingreso",
       "campos": [
         "estadoInventario"
       ]
