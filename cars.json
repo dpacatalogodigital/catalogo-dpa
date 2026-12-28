@@ -1833,11 +1833,11 @@
       "datos": "Diesel - AT8",
       "marca": "VOLKSWAGEN",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-08-28-at-5.27.12-pm-1-.jpeg-1789071826285-0",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "fechaAlta": null,
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:17:30.715Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-09-20T15:10:44.556Z"
+      "fechaUltimaModificacion": "2026-12-28T19:17:30.715Z"
     },
     {
       "imagenes": [
@@ -9327,6 +9327,18 @@
       "vehiculoId": 40,
       "tipo": "baja",
       "fecha": "2026-12-28T19:16:06.716Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "84c137fe-dbb4-4fa1-8fe1-31d522ac3871",
+      "vehiculoId": 3,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:17:30.715Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
