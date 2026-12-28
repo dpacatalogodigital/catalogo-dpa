@@ -1940,11 +1940,11 @@
       "datos": "Diesel - MT6",
       "marca": "VOLKSWAGEN",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-08-06-at-10.03.03-am-1-.jpeg-1789074389374-0",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "fechaAlta": null,
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-28T19:30:12.888Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": null
+      "fechaUltimaModificacion": "2026-12-28T19:30:12.888Z"
     },
     {
       "imagenes": [
@@ -9351,6 +9351,18 @@
       "vehiculoId": 50,
       "tipo": "baja",
       "fecha": "2026-12-28T19:28:56.842Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "24af6ec2-9842-46af-8ae8-42ae2cbcc286",
+      "vehiculoId": 52,
+      "tipo": "baja",
+      "fecha": "2026-12-28T19:30:12.888Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
