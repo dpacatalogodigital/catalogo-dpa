@@ -672,11 +672,11 @@
       "datos": "Nafta - MT5",
       "marca": "FORD",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-06-11-at-10.01.41-am.jpeg-1789062649604-0",
-      "estadoInventario": "activo",
+      "estadoInventario": "reservado",
       "fechaAlta": null,
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": null
+      "fechaUltimaModificacion": "2026-12-28T18:17:27.251Z"
     },
     {
       "modelo": "Focus 1.6 S 5 Puertas",
@@ -9247,6 +9247,18 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado",
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "3e25f3ff-3f86-4165-b246-1c85dd51dbbb",
+      "vehiculoId": 22,
+      "tipo": "modificacion",
+      "fecha": "2026-12-28T18:17:27.251Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "reservado",
+      "campos": [
         "estadoInventario"
       ]
     }
