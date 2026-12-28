@@ -5242,10 +5242,49 @@
       "descripcion": "",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/d07f68cb-e6be-48cc-93d2-9a49d43304c3.jpg"
+    },
+    {
+      "id": 139,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/fa45b819-0158-4d38-9e36-5e625f1f76d2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/841330d2-7f84-4009-93e9-1ca59f738277.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/7f7045ff-d04c-4967-8fb3-b8e158ff329e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b904a991-5bab-40c6-ab9d-ef439a171df2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/ad6f3177-71d8-4ed2-979c-6a7f52275b95.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e92cc469-56cd-4f01-aadc-71a89d5516dc.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/92404452-5006-421d-85bd-c25e81fc305d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/8b956978-dd8b-48ba-8541-451a6b9dc53d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/74918205-3b77-4b5a-b2b1-09f53488e1e0.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/bce13861-badf-474d-a447-fcd6135aae4e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f2e2bac3-fcda-47a8-92d8-b7280fea5de6.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/619276e8-efee-4ca9-8e39-7c77d3d3e756.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1072f459-bd79-410c-a283-f124e620b1cc.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5ba35346-86d2-43bf-8021-9e110ca8e7c8.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/440e6284-8283-43fc-9a52-d2ed39b0cf84.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c518ee44-a507-4bc2-b72a-8afd36de455c.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/7b6e2183-69b3-4757-b106-13e46673029d.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-28T23:10:02.367Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-28T23:10:02.367Z",
+      "marca": "FORD",
+      "modelo": "Ranger 2.5 XL Safety ",
+      "tipo": "Pick-Up",
+      "anio": 2016,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "MT - Nafta/GNC",
+      "precio": "",
+      "descripcion": "",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/fa45b819-0158-4d38-9e36-5e625f1f76d2.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 139,
+  "nextId": 140,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -9392,6 +9431,31 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "c84174b8-8292-4000-9f1b-41bfb06881d9",
+      "vehiculoId": 139,
+      "tipo": "alta",
+      "fecha": "2026-12-28T23:10:02.367Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
