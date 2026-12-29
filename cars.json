@@ -5033,12 +5033,12 @@
         "/catalogo-dpa/imagenes/vehiculos/138de4de-b870-48c5-9e07-c6fcce9f2af3.jpg",
         "/catalogo-dpa/imagenes/vehiculos/4159ce79-a2cc-4890-bf40-c6ebef87711f.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T18:29:51.456Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T18:29:51.456Z",
+      "fechaUltimaModificacion": "2026-12-29T18:31:08.026Z",
       "marca": "NISSAN",
       "modelo": "Frontier 2.3 Bi-Turbo PRO-4X 4x4",
       "tipo": "Pick-Up",
@@ -5048,7 +5048,7 @@
       "datos": "L/22 - AT7 - Diesel",
       "precio": "",
       "descripcion": "* Motor 2.3 Bi-Turbo diésel de 190 CV y 450 Nm de torque\n* Tracción 4x4 con reductora y selector electrónico\n* Bloqueo de diferencial trasero\n* Suspensión trasera Multilink con eje rígido y resortes helicoidales\n* Frenos a disco en las cuatro ruedas\n* Climatizador automático bizona\n* Tapizados en cuero con insignias exclusivas PRO-4X\n* Techo solar eléctrico\n* Volante multifunción revestido en cuero\n* Control de velocidad crucero\n* Instrumental con pantalla color de 7”\n* Sistema multimedia Nissan Connect de 8”\n* Apple CarPlay y Android Auto\n* Acceso sin llave y arranque por botón\n* Monitor de visión periférica 360° con detección de objetos en movimiento\n* Sensores de estacionamiento traseros\n* Alerta de colisión frontal y frenado autónomo de emergencia\n* Alerta de cambio involuntario de carril\n* Alerta de punto ciego\n* Alerta de tráfico cruzado trasero\n* Monitor de fatiga del conductor\n* Asistente de luces altas automáticas\n* Control de estabilidad y tracción\n* Asistente de arranque en pendiente y control de descenso\n* 6 airbags\n* Anclajes ISOFIX\n* Ópticas delanteras Signature LED\n* Faros antiniebla LED\n* Espejos eléctricos, rebatibles automáticamente y calefaccionados\n* Llantas de aleación negras de 17”\n* Neumáticos All Terrain 255/65 R17\n* Parrilla Piano Black\n* Estribos laterales negros\n* Barra deportiva exclusiva PRO-4X\n* Protección inferior de motor\n* Detalles estéticos exclusivos PRO-4X",
-      "estadoInventario": "activo",
+      "estadoInventario": "reservado",
       "portada": "/catalogo-dpa/imagenes/vehiculos/616f3656-bf93-411f-b53f-bd69851ceb1a.jpg"
     },
     {
@@ -9749,6 +9749,19 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "0ace7050-9916-4bc1-9e6f-ab1f166350f0",
+      "vehiculoId": 133,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T18:31:08.026Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "reservado",
+      "campos": [
+        "recienLlegado",
+        "estadoInventario"
       ]
     }
   ],
