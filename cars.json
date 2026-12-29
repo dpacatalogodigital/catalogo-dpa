@@ -5068,12 +5068,12 @@
         "/catalogo-dpa/imagenes/vehiculos/aca3dbc7-b7e1-4aab-b2c5-f60764a5670e.jpg",
         "/catalogo-dpa/imagenes/vehiculos/8328e032-d146-4ec4-8052-ecedf0090d34.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T18:45:04.060Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T18:45:04.060Z",
+      "fechaUltimaModificacion": "2026-12-29T18:34:54.509Z",
       "marca": "NISSAN",
       "modelo": "March 1.6 Active Pure Drive ",
       "tipo": "Hatch",
@@ -9781,6 +9781,18 @@
       "vehiculoId": 140,
       "tipo": "modificacion",
       "fecha": "2026-12-29T18:33:51.747Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "46df2f97-6144-4791-8f26-04e06da346bd",
+      "vehiculoId": 134,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T18:34:54.509Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
