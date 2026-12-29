@@ -5304,12 +5304,12 @@
         "/catalogo-dpa/imagenes/vehiculos/7aa0290f-9841-4a90-b430-b73f642c853e.jpg",
         "/catalogo-dpa/imagenes/vehiculos/94e89ed2-6675-4c0d-a545-b6a6b321d102.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-28T23:22:43.535Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-28T23:22:43.535Z",
+      "fechaUltimaModificacion": "2026-12-29T18:33:51.747Z",
       "marca": "CHEVROLET",
       "modelo": "TrailBlazer 2.8 TDI 4x4 LTZ",
       "tipo": "SUV",
@@ -9769,6 +9769,18 @@
       "vehiculoId": 130,
       "tipo": "modificacion",
       "fecha": "2026-12-29T18:32:35.371Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "1dd04d2c-485c-4210-9d69-7619ee5148c9",
+      "vehiculoId": 140,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T18:33:51.747Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
