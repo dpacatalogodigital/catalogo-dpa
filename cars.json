@@ -4441,12 +4441,12 @@
         "/catalogo-dpa/imagenes/vehiculos/5ed73fd1-488d-412a-b4e3-97120e617fff.jpg",
         "/catalogo-dpa/imagenes/vehiculos/0058cb6f-30b9-4156-a0ff-c0ff0dfb5c48.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-30T20:21:09.255Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-30T20:21:09.255Z",
+      "fechaUltimaModificacion": "2026-12-29T18:29:58.899Z",
       "marca": "FORD",
       "modelo": "Mustang GT 5.0 V8",
       "tipo": "Coupé",
@@ -9732,6 +9732,18 @@
       "vehiculoId": 117,
       "tipo": "modificacion",
       "fecha": "2026-12-29T18:26:18.279Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "7a969ad1-3d5d-4172-995a-e808e99728f6",
+      "vehiculoId": 118,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T18:29:58.899Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
