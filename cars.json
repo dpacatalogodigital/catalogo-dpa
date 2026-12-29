@@ -5360,10 +5360,49 @@
       "descripcion": "* Motor 1.6 VTi naftero de 115 CV\n* Dirección asistida eléctrica\n* Pantalla multimedia táctil de 7”\n* Navegador GPS integrado\n* Conectividad Bluetooth y USB\n* Aire acondicionado\n* Peugeot i-Cockpit con volante compacto\n* Comandos de audio al volante\n* Control de velocidad crucero y limitador\n* Computadora de a bordo\n* Volante regulable en altura y profundidad\n* Butaca del conductor regulable en altura\n* Levantavidrios eléctricos\n* Espejos exteriores con regulación eléctrica\n* Cierre centralizado con comando a distancia\n* Llantas de aleación de 16”\n* Faros antiniebla delanteros\n* Luces diurnas LED\n* Frenos ABS con distribución electrónica y asistencia de emergencia\n* Doble airbag frontal\n* Anclajes ISOFIX",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/ba61f508-eab8-41ff-a613-8cdbbfd96cad.jpg"
+    },
+    {
+      "id": 142,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/ae7d30b0-85e1-47b9-88bb-dba98891b41f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/3a5ef9bc-c479-4a40-b694-eee37dde5409.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e3feaddf-c450-4064-82cc-41a665e4badf.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c4fc85d1-91bd-402e-aa17-4104ad711d28.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/872255b0-f1aa-4c3c-b456-0642779da6a6.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/9aadb981-ebc4-46c6-b76b-d59c45eecc30.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/a891a724-c9f6-40db-a644-cbe1fbb74b84.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/b4f86cd6-4aa7-4c4a-a307-6ff479f7f8a2.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/bba9e23b-9dfe-4467-81ce-2a18a4befc5c.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c8fd2ba5-657e-48cc-b48c-fd040ed6377c.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/c79ac629-a982-4b73-aac3-46e4e8f10d88.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/43bd464a-f4d0-4001-a0eb-2823df6b029e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/36f9dd2a-9965-4fb3-9b8c-79be9d25a6e9.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/0f3758f6-e459-470a-8565-45cca507b78a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/d0a8084d-1c28-4e8f-a294-aed68275f3ea.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/361b7fd4-9619-4aa2-b59b-3985d44c5b5b.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/a7829d2f-cbd9-49ba-8f6e-4173982909cd.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-29T18:17:02.464Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-29T18:17:02.464Z",
+      "marca": "CHEVROLET",
+      "modelo": " Cruze 1.4T LT",
+      "tipo": "Sedán",
+      "anio": 2018,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "MT - Nafta",
+      "precio": "",
+      "descripcion": "- Motor y Mecánica:\n - 1.4L Turbo EcoTec, 153 CV a 5.000 rpm, 245 Nm a 2.000 rpm\n - Caja manual de 6 velocidades\n - Tracción delantera\n- Seguridad:\n - 6 airbags: frontales, laterales delanteros y de cortina\n - Frenos ABS con distribución electrónica de frenado y asistencia de frenado de emergencia\n - Discos en las 4 ruedas\n - Control de estabilidad y tracción\n - Monitor de presión de neumáticos\n - Anclajes ISOFIX para sillas infantiles\n - Cámara de retroceso y sensores de estacionamiento traseros\n- Confort:\n - Climatizador automático \n - Dirección asistida eléctrica progresiva\n - Volante multifunción revestido en cuero con ajuste en altura y profundidad\n - Asiento del conductor con ajuste de altura manual\n - Tapizado en cuero\n - Vidrios eléctricos delanteros y traseros\n - Espejos exteriores eléctricos y térmicos\n - Control de velocidad crucero\n- Tecnología:\n - Pantalla táctil de 7\"\n - Apple CarPlay y Android Auto\n - Conexión Bluetooth y USB\n - Computadora de a bordo\n- Exterior:\n - Llantas de aleación 17\"\n - Faros delanteros halógenos con encendido automático\n - Faros antiniebla delanteros y traseros",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/ae7d30b0-85e1-47b9-88bb-dba98891b41f.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 142,
+  "nextId": 143,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -9598,6 +9637,31 @@
       "campos": [
         "imagenes",
         "portada"
+      ]
+    },
+    {
+      "id": "ca310a68-8e78-471a-9029-ba692cecf38c",
+      "vehiculoId": 142,
+      "tipo": "alta",
+      "fecha": "2026-12-29T18:17:02.464Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
