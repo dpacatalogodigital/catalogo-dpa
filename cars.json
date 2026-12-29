@@ -5225,12 +5225,12 @@
         "/catalogo-dpa/imagenes/vehiculos/cbb6e9b4-971b-443d-940c-d453e8415986.jpg",
         "/catalogo-dpa/imagenes/vehiculos/4f1bd60d-08b2-4975-a714-ffe2d4754281.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T19:15:40.754Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-29T21:48:33.569Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T19:15:40.754Z",
+      "fechaUltimaModificacion": "2026-12-29T21:48:33.569Z",
       "marca": "CHEVROLET",
       "modelo": "Onix Joy 1.4",
       "tipo": "Hatch",
@@ -5240,7 +5240,7 @@
       "datos": "MT5 - Nafta",
       "precio": "",
       "descripcion": "",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/d07f68cb-e6be-48cc-93d2-9a49d43304c3.jpg"
     },
     {
@@ -9810,6 +9810,19 @@
       "estadoPosterior": "activo",
       "campos": [
         "recienLlegado"
+      ]
+    },
+    {
+      "id": "b878c1ab-4402-4469-a5b9-8f4e2723c7a0",
+      "vehiculoId": 138,
+      "tipo": "baja",
+      "fecha": "2026-12-29T21:48:33.569Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "recienLlegado",
+        "estadoInventario"
       ]
     }
   ],
