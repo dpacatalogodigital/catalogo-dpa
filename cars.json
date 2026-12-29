@@ -1571,7 +1571,7 @@
       "anio": 2018,
       "tipo": "Sedán",
       "id": 44,
-      "kilometros": 100000,
+      "kilometros": 125000,
       "datos": "Nafta - AT",
       "marca": "TOYOTA",
       "portada": "/catalogo-dpa/imagenes/vehiculos/whatsapp-image-2026-05-12-at-12.17.56-pm.jpeg-1789070878966-0",
@@ -1579,7 +1579,7 @@
       "fechaAlta": null,
       "fechaBaja": "2026-10-21T15:50:12.397Z",
       "fechaReingreso": "2026-12-28T19:13:30.723Z",
-      "fechaUltimaModificacion": "2026-12-28T19:13:30.723Z"
+      "fechaUltimaModificacion": "2026-12-29T21:50:04.148Z"
     },
     {
       "imagenes": [
@@ -9823,6 +9823,18 @@
       "campos": [
         "recienLlegado",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "5703a078-67a4-404a-87a7-30a51cd9cd8a",
+      "vehiculoId": 44,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T21:50:04.148Z",
+      "mes": "2026-12",
+      "estadoAnterior": "reingreso",
+      "estadoPosterior": "reingreso",
+      "campos": [
+        "kilometros"
       ]
     }
   ],
