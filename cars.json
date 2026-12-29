@@ -5107,12 +5107,12 @@
         "/catalogo-dpa/imagenes/vehiculos/b92c558b-c500-4f6a-ad63-94c7c52f206a.jpg",
         "/catalogo-dpa/imagenes/vehiculos/ae2d6fbf-db77-49a7-a1ab-d8fb2004258e.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T19:00:14.860Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T19:00:14.860Z",
+      "fechaUltimaModificacion": "2026-12-29T18:36:00.364Z",
       "marca": "FORD",
       "modelo": " Focus 1.6 S 4 Puertas",
       "tipo": "Sedán",
@@ -9793,6 +9793,18 @@
       "vehiculoId": 134,
       "tipo": "modificacion",
       "fecha": "2026-12-29T18:34:54.509Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
+      ]
+    },
+    {
+      "id": "08028894-f1da-498d-9feb-a59872aff4c6",
+      "vehiculoId": 135,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T18:36:00.364Z",
       "mes": "2026-12",
       "estadoAnterior": "activo",
       "estadoPosterior": "activo",
