@@ -4911,12 +4911,12 @@
         "/catalogo-dpa/imagenes/vehiculos/f4beeb84-33c3-4359-9276-dcf7034a142c.jpg",
         "/catalogo-dpa/imagenes/vehiculos/ae58cf0f-9616-47fe-aa65-8af5e9fe5aee.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-06T17:24:36.097Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-06T17:24:36.097Z",
+      "fechaUltimaModificacion": "2026-12-29T18:32:35.371Z",
       "marca": "TOYOTA",
       "modelo": "SW4 3.0 TDI",
       "tipo": "SUV",
@@ -9762,6 +9762,18 @@
       "campos": [
         "recienLlegado",
         "estadoInventario"
+      ]
+    },
+    {
+      "id": "28d450f3-f10b-4046-adf9-c5d80d170461",
+      "vehiculoId": 130,
+      "tipo": "modificacion",
+      "fecha": "2026-12-29T18:32:35.371Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "recienLlegado"
       ]
     }
   ],
