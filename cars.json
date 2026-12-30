@@ -5437,10 +5437,48 @@
       "descripcion": "",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/8f57f6c6-fcc4-4d24-b4cd-f19a1472476c.jpg"
+    },
+    {
+      "id": 144,
+      "imagenes": [
+        "/catalogo-dpa/imagenes/vehiculos/d649e568-0fd4-46b9-957a-36395dfac74e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/72c3566b-9832-41ca-a6cb-ce375f6e1567.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/f4927d54-db28-4c7b-b65b-d47bbfa0e87a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/8a3827b7-bdfd-419c-9136-be96ed104572.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/9c88cd3e-446b-4161-9b7b-93c2b3748541.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/76ac2a88-8bac-43b6-b163-bb75c93128dc.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/04b157a6-6a20-4076-932b-2aacd0e9bb3b.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e34dd7c8-9d2b-4791-9d22-0edd16a40a71.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/1c719ef9-48eb-466d-82ca-faaf697a6985.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/e56f9777-0a80-4d57-b80f-fd9dd095066a.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/d5a40ab4-0894-4160-8567-a1d14561e342.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/5a300a07-1a05-4bd3-954c-ee1678d8910d.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/2f43bc60-78aa-456d-83c5-586420762be7.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/a3ce1d78-90e6-4161-bf4f-e621e4dc292e.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/70488d0d-31a1-492e-adef-2ae3866a4c9f.jpg",
+        "/catalogo-dpa/imagenes/vehiculos/9ae562cb-64bd-4c03-a084-8fdd92623f9f.jpg"
+      ],
+      "recienLlegado": true,
+      "sale": false,
+      "fechaAlta": "2026-12-30T14:39:33.102Z",
+      "fechaBaja": null,
+      "fechaReingreso": null,
+      "fechaUltimaModificacion": "2026-12-30T14:39:33.102Z",
+      "marca": "FIAT",
+      "modelo": "Grand Siena 1.4 Attractive ",
+      "tipo": "Sedán",
+      "anio": 2015,
+      "kilometros": null,
+      "condicion": "usado",
+      "datos": "MT - Nafta",
+      "precio": "",
+      "descripcion": "",
+      "estadoInventario": "activo",
+      "portada": "/catalogo-dpa/imagenes/vehiculos/d649e568-0fd4-46b9-957a-36395dfac74e.jpg"
     }
   ],
   "schemaVersion": 1,
-  "nextId": 144,
+  "nextId": 145,
   "movimientos": [
     {
       "id": "12f56e68-c6f8-452f-97d7-5c40bf3f8ef0",
@@ -9847,6 +9885,31 @@
       "estadoPosterior": "activo",
       "campos": [
         "descripcion"
+      ]
+    },
+    {
+      "id": "506a3295-eeeb-4ee9-a743-3fa11787b822",
+      "vehiculoId": 144,
+      "tipo": "alta",
+      "fecha": "2026-12-30T14:39:33.102Z",
+      "mes": "2026-12",
+      "estadoAnterior": null,
+      "estadoPosterior": "activo",
+      "campos": [
+        "marca",
+        "modelo",
+        "tipo",
+        "anio",
+        "kilometros",
+        "condicion",
+        "datos",
+        "precio",
+        "recienLlegado",
+        "sale",
+        "descripcion",
+        "imagenes",
+        "portada",
+        "estadoInventario"
       ]
     }
   ],
