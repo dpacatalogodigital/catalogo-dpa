@@ -5269,7 +5269,7 @@
       "fechaAlta": "2026-12-28T23:10:02.367Z",
       "fechaBaja": null,
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-28T23:10:02.367Z",
+      "fechaUltimaModificacion": "2026-12-30T14:34:08.426Z",
       "marca": "FORD",
       "modelo": "Ranger 2.5 XL Safety ",
       "tipo": "Pick-Up",
@@ -5278,7 +5278,7 @@
       "condicion": "usado",
       "datos": "MT - Nafta/GNC",
       "precio": "",
-      "descripcion": "",
+      "descripcion": "* Motor 2.5 Duratec naftero, 4 cilindros y 16 válvulas\n* 166 CV de potencia y 225 Nm de torque\n* Caja manual de 5 velocidades\n* Tracción trasera 4x2\n* Equipo de GNC con 3 tubos\n* Cuatro cubiertas nuevas\n* Llantas de aleación\n* Paragolpes color carrocería\n* Lona cubrecaja\n* Dirección asistida hidráulica\n* Aire acondicionado\n* Cierre centralizado\n* Volante regulable en altura\n* Inyección electrónica multipunto\n* Frenos delanteros a disco ventilados\n* Sistema de frenos ABS con distribución electrónica de frenado\n* Doble airbag frontal\n* Chasis de largueros de alta resistencia\n* Suspensión trasera con elásticos",
       "estadoInventario": "activo",
       "portada": "/catalogo-dpa/imagenes/vehiculos/fa45b819-0158-4d38-9e36-5e625f1f76d2.jpg"
     },
@@ -9835,6 +9835,18 @@
       "estadoPosterior": "reingreso",
       "campos": [
         "kilometros"
+      ]
+    },
+    {
+      "id": "93d7c4d2-1346-452d-9801-c2336bb72b8c",
+      "vehiculoId": 139,
+      "tipo": "modificacion",
+      "fecha": "2026-12-30T14:34:08.426Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "activo",
+      "campos": [
+        "descripcion"
       ]
     }
   ],
