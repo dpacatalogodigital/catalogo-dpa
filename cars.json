@@ -4052,9 +4052,9 @@
       "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-11-12T21:11:18.058Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-31T13:20:41.730Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-11-12T21:11:18.058Z",
+      "fechaUltimaModificacion": "2026-12-31T13:20:41.730Z",
       "marca": "VOLKSWAGEN",
       "modelo": "Amarok 2.0 TDI Highline 4x2 180CV",
       "tipo": "Pick-Up",
@@ -4064,7 +4064,7 @@
       "datos": "AT - Diesel",
       "precio": "",
       "descripcion": "",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/1f47a645-c394-4171-8725-93aaed509d00.jpg"
     },
     {
@@ -9932,6 +9932,18 @@
       "fecha": "2026-12-31T13:18:47.007Z",
       "mes": "2026-12",
       "estadoAnterior": "reservado",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "a7bbc764-8151-4a1f-9fdb-ecf038832eec",
+      "vehiculoId": 108,
+      "tipo": "baja",
+      "fecha": "2026-12-31T13:20:41.730Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
       "estadoPosterior": "vendido",
       "campos": [
         "estadoInventario"
