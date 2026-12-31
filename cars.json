@@ -5146,12 +5146,12 @@
         "/catalogo-dpa/imagenes/vehiculos/550453a3-0f9e-4740-8024-36342e4d747f.jpg",
         "/catalogo-dpa/imagenes/vehiculos/23cca539-0fed-4bde-9d98-7ff7b14a86f9.jpg"
       ],
-      "recienLlegado": true,
+      "recienLlegado": false,
       "sale": false,
       "fechaAlta": "2026-12-15T19:06:29.178Z",
-      "fechaBaja": null,
+      "fechaBaja": "2026-12-31T13:18:02.464Z",
       "fechaReingreso": null,
-      "fechaUltimaModificacion": "2026-12-15T19:06:56.221Z",
+      "fechaUltimaModificacion": "2026-12-31T13:18:02.464Z",
       "marca": "TOYOTA",
       "modelo": "Corolla 1.8 XEi Pack",
       "tipo": "Hatch",
@@ -5161,7 +5161,7 @@
       "datos": "L/17 –  MT6 - Nafta",
       "precio": "",
       "descripcion": "- Motor 1.8 naftero Dual VVT-i de 140 CV\n- Distribución por cadena\n- Dirección asistida  eléctrica\n- Climatizador automático digital\n- Tapizados en cuero\n- Volante multifunción revestido en cuero\n- Control de velocidad crucero\n- Pantalla multimedia táctil de 7”\n- Navegador GPS, Bluetooth y USB\n- Cámara de retroceso\n- Computadora de a bordo con display color de 4,2”\n- Espejos exteriores con regulación y rebatimiento eléctrico\n- Espejo retrovisor interior fotocromático\n- Encendido automático de luces\n- Levantavidrios eléctricos en las cuatro puertas\n- Ópticas delanteras Bi-LED\n- Faros traseros LED\n- Faros antiniebla\n- Llantas de aleación de 16”\n- Control de estabilidad y tracción\n- Asistente de arranque en pendiente\n- Frenos a disco en las cuatro ruedas\n- ABS con distribución electrónica y asistencia de frenado\n- 7 airbags\n- Anclajes ISOFIX",
-      "estadoInventario": "activo",
+      "estadoInventario": "vendido",
       "portada": "/catalogo-dpa/imagenes/vehiculos/3e84840a-10f4-418a-b964-39ddb06588c4.jpg"
     },
     {
@@ -9909,6 +9909,19 @@
         "descripcion",
         "imagenes",
         "portada",
+        "estadoInventario"
+      ]
+    },
+    {
+      "id": "f5e1454e-0305-4242-a48b-89ee5044fa8d",
+      "vehiculoId": 136,
+      "tipo": "baja",
+      "fecha": "2026-12-31T13:18:02.464Z",
+      "mes": "2026-12",
+      "estadoAnterior": "activo",
+      "estadoPosterior": "vendido",
+      "campos": [
+        "recienLlegado",
         "estadoInventario"
       ]
     }
